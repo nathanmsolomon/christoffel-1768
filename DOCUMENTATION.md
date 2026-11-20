@@ -1,0 +1,155 @@
+# Christoffel 1768: processes and materials
+
+## 1. Aim
+
+Fonts rebuilt from nine founts cut by Christoffel van Dijck (1606–1669, Amsterdam), as
+they were printed in Johannes Enschedé's type specimen *Proef van Letteren, welke gegooten
+worden in de Nieuwe Haarlemsche Lettergieterij van J. Enschedé* (Haarlem, 1768). Van Dijck's
+foundry passed after his death through the Elzeviers and Athias, and some of his matrices
+reached Enschedé; the 1768 specimen marks those founts "Chr. van Dyk sculpsit."
+
+The fonts are measured, not drawn. Every letter shape is the registered average of real
+impressions in two copies of the specimen, and every sidebearing is solved from the
+distances between printed neighbours. The same pipeline made Caslon 1734
+(github.com/nathanmsolomon/caslon-1734) and Colines Gros-romain
+(github.com/nathanmsolomon/colines-1531).
+
+**The rule: measure, never invent.** A letter is in a font only when real impressions of
+it exist in the fount's 1768 block. Nothing is borrowed from another size or face, and
+nothing is drawn or completed by hand. A letter the block does not show is missing here.
+
+## 2. Materials
+
+### 2.1 The two copies
+
+| Copy | Holder | Internet Archive | Resolution |
+|---|---|---|---|
+| 0 | St Bride Library, London | `20248_202208` | about 476 ppi on the type (used at its own scale) |
+| 1 | Wellcome Collection, London | `b30530398` | scaled ×1.1622 to the St Bride copy's frame, measured from the line pitch (the IA ppi metadata is wrong) |
+
+Each fount is one block of text on one page, so each font has exactly two impressions'
+worth of text: the same block in each copy. The Wellcome page number is the St Bride page
+number + 5.
+
+### 2.2 The founts
+
+| Fount | Published as | St Bride / Wellcome page | Measured body |
+|---|---|---|---|
+| Joly Romein No. 2 | Christoffel 1768 Joly, Regular | n102 / n107 | 6.6 pt |
+| Joly Curcyf No. 2 | Christoffel 1768 Joly, Italic | n102 / n107 | 6.6 pt |
+| Parel Romein No. 3 | Christoffel 1768 Parel, Regular | n104 / n109 | 5.9 pt |
+| Parel Curcyf No. 3 | Christoffel 1768 Parel, Italic | n106 / n111 | 5.6 pt |
+| Robyn Romein No. 2 | Christoffel 1768 Robyn, Regular | n106 / n111 | 4.6 pt |
+| Robyn Curcyf | Christoffel 1768 Robyn, Italic | n106 / n111 | 4.6 pt |
+| Augustyn Duits No. 2 | Christoffel 1768 Augustyn Duits | n116 / n121 | 13.4 pt |
+| Mediaan Duits No. 2 | Christoffel 1768 Mediaan Duits | n118 / n123 | 11.9 pt |
+| Descendiaan Duits No. 2 | Christoffel 1768 Descendiaan Duits | n120 / n125 | 9.8 pt |
+
+The Descendiaan Psalm-Nooten (music type, n130) has no letters and is not used. The body
+is the line pitch measured on the scans.
+
+### 2.3 Searched and not used
+
+- Enschedé's 1748 and 1757 specimens (Internet Archive `20246`, `20249`): more impressions
+  of some founts may be there; not yet harvested.
+- Selden, *Opera Omnia* vol. 2 (1726): its roman is a different cut.
+- The 1681 specimen of Daniel Elzevier's widow (Wikimedia Commons): about 190 ppi, enough
+  for large sizes only.
+- John A. Lane, *The Enschedé Type Specimens of 1768 & 1773* (1993), which says which 1768
+  founts are really Van Dijck's, was not available. The attributions here are Enschedé's
+  own captions.
+
+## 3. Pipeline
+
+1. **Blocks.** `scripts/fetch_sources.py` downloads both copies and cuts every block
+   (`configs/blocks.json`, made by `scripts/make_blocks.py` from `configs/vd_founts.json`
+   and `configs/vd_boxes.json`). Each block is deskewed; the italics are sheared upright by
+   one slant per fount for both copies (Joly 15.5°, Parel 14.75°, Robyn 15.0°), since
+   automatic slant was unreliable at these sizes. Uncertain sorts are blanked on both copies.
+   Re-cut blocks match the ones the fonts were built from exactly for the Wellcome copy and
+   to within a fraction of a grey level on a few pixels for St Bride (JPEG 2000 decoder
+   rounding).
+2. **Transcription.** `transcriptions/<fount>.txt`, read by eye line by line (OCR
+   fragmented these small blocks). Ligature sorts are in braces (`{ſt}`, `{ſſ}`, `{ct}`,
+   `{fi}`), `ꝛ` is r rotunda, `ĳ` the Dutch ij sort, `/` the virgule. `{LIG:…}` marks a
+   doubtful word or sort (turned, broken, or from another fount): alignment places it so its
+   neighbours stay in step, and the build drops it.
+3. **Build.** `scripts/run_size.py configs/<fount>.json`: segmentation, alignment of every
+   word to its transcription (three rounds), registration and averaging of each letter's
+   impressions, spacing from printed neighbours, the OpenType build, a fidelity measure and
+   automatic glyph checks. `scripts/run_vd_founts.py` builds them all in turn.
+
+## 4. Decisions per fount
+
+Every config carries its own `_…_why` notes. The fixes, all found by eye on contact sheets
+of each font's averages:
+
+| Fount | Problem | Fix |
+|---|---|---|
+| Joly Curcyf | the swash Q's tail runs under R, so Q+R were cut as one piece and later capitals slid; "Z." cut as one piece slid the lowercase | Q R as a doubtful word (Q dropped); `prefer_seg`, `relabel` and `drop_words` for the lowercase line |
+| Parel Romein | "AB" set touching | transcribed as one word |
+| Robyn Romein | box cut the last line's descenders; ct and ſt words slid on the last line | box extended; those words dropped (`drop_words`), so no ct or ſt ligature |
+| Robyn Curcyf | a pied block: roman sorts in italic words, wide gaps inside words, specks, margin marks in the Wellcome copy | re-transcribed with roman and broken words as doubtful; box moved past the margin marks; word breaks fitted to expected word widths (`width_cuts`, `scripts/word_cuts.py`) instead of the widest gaps |
+| Augustyn, Mediaan Duits | alignment slid one line by a word in one copy | `prefer_seg`; Mediaan `drop_words` for those words (the other copy supplies them) |
+| Descendiaan Duits | "noſoſovyſ" misread; M and S touch; the Wellcome alphabet line lost A | corrected transcription; "MS" as one word; Wellcome capitals dropped, St Bride supplies them |
+
+Config options: `prefer_seg` uses clean gap-cut words from segmentation where available;
+`relabel` re-maps one line's labels; `drop_words` removes words found mis-cut in one copy;
+`check_refs` names the reference averages for the glyph checker (each Duits fount is checked
+against the other two, as no other blackletter averages exist).
+
+Two further experiments were tried on Robyn and rejected: harvesting the roman sorts of the
+Robyn Curcyf block into Robyn Romein (they came out italic or mixed; 7 → 19 flagged glyphs),
+and taking capitals from the same block into Robyn Curcyf (B, H and I came out upright).
+
+## 5. Checks
+
+- **Fidelity**: the median IoU between each font glyph and its printed impressions, against
+  the IoU of the impressions with each other (README table). The font beats the print in
+  every case.
+- **Glyph checks** (`check_glyphs.py`): shape and proportion tests against reference
+  averages. Flags remaining at release: Joly Romein 1 (J), Joly Curcyf 9, Parel Romein 2 (j v),
+  Parel Curcyf 7 (mostly false alarms; the swash Q is genuine), Robyn Romein 7, Robyn
+  Curcyf 12, Augustyn Duits 11, Mediaan Duits 7, Descendiaan Duits 10. For the Duits founts,
+  descender and ascender flags assume roman proportions and are read loosely.
+- **Eye review**: a contact sheet of every font's averages, and per-impression sheets for
+  flagged letters.
+
+## 6. What each font contains
+
+Clean versions (the Impression versions match, except that Robyn Curcyf Impression also
+has g). No font has figures.
+
+| Font | Capitals | Lowercase | Punctuation | Ligatures |
+|---|---|---|---|---|
+| Joly Regular | AIJMNPRSU | abcdefghijlmnopqrstuvæſ | & , - . : ; | ſi ſt ſſ |
+| Joly Italic | ABCDEFGHIJKLNOPRSTUVWXYZ | abcdefghijklmnopqrstuvwxyzæſ | & , . | ſt ſſ |
+| Parel Regular | ABCDEGHIKLMNOPRTWXYZ | abcdefghijklmnopqrstuvwxæſ | & , - . | ct fi ſi ſt ſſ |
+| Parel Italic | ACDEFILMNPQTV | abcdefghijlmnopqrstuvyſ | & , - . : | ct fi fl ſt ſſ |
+| Robyn Regular | BCEIJMNPRTV | abcdefghijlmnopqrstuvxyæſ | & , - . ; | ſſ |
+| Robyn Italic | AMPTVZ | abcdeijlmnopqrstuàſ | , . ; | ct ſt |
+| Augustyn Duits | ABCDEFGHIKLMNOPQRSTUVWXYZ | abcdeghiklmnorstvwyĳſꝛ | - . | |
+| Mediaan Duits | ABEGHIKLMOPQRSTUVWXY | abcdefghiklmnorstuvwyſꝛ | . / | |
+| Descendiaan Duits | ABCDEFGHJKLMSTZ | abcdeghiklmnoprstvwyzĳſꝛ | - / : | |
+
+### Known weak glyphs
+
+- **Robyn Curcyf**: the weakest font. c (seen only inside the ct ligature), p, j, P, T and M
+  rest on one or two poor impressions; A, V and Z are fair; g failed the clean build and is in
+  the Impression version only.
+- Joly Curcyf: j in the Wellcome copy is partly the i before it; k has one impression; W and U
+  are soft.
+- Robyn Romein: I carries a sliver of m; ſſ a speck.
+- Mediaan Duits: S is double-imaged (soft, not wrong). Augustyn Duits: k is soft.
+- Descendiaan Duits: r carries a neighbour, s a speck, and ĳ is rough.
+- The Impression versions use one real impression per glyph, and some of those are damaged:
+  Robyn Romein Impression's M is a broken sort (about half an M), and Joly Romein Impression's
+  P is a partial impression.
+
+## 7. Names
+
+Published as **Christoffel 1768**, after the punchcutter and the specimen. "Van Dijck" is
+the name of a Monotype typeface, and "DTL Elzevir" is the Dutch Type Library's revival of
+Van Dijck's types; these fonts are unrelated to either. The working files in the pipeline
+use the name "Van Dijck" (`fonts/VanDijck*.otf`, configs, scripts); the release step
+renames them.

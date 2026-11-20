@@ -1,0 +1,60 @@
+{
+ "name": "robyn2_roman",
+ "family": "Van Dijck Robyn",
+ "style": "Roman",
+ "trans": "transcriptions/robyn2_roman.txt",
+ "images": {
+  "0": "work/robyn2_roman_p0.png",
+  "1": "work/robyn2_roman_p1.png"
+ },
+ "boxes": {
+  "0": [
+   0,
+   0,
+   1902,
+   262
+  ],
+  "1": [
+   0,
+   0,
+   1972,
+   298
+  ]
+ },
+ "ntext": 6,
+ "rounds": 3,
+ "no_alpha_merge": true,
+ "synth": "ſſ:ſ+ſ,ſt:ſ+t,ſi:ſ+i,ct:c+t",
+ "_note": "Nov 18 2026, harvest of the 1768 Enschede founts captioned 'Chr. van Dyk sculpsit'. Copy 0 = St Bride (IA 20248_202208), copy 1 = Wellcome (IA b30530398) scaled x1.1622; blocks cut by scripts/make_blocks.py (configs/blocks.json). {LIG:w} = doubtful word/sort: placed by alignment, dropped by the build.",
+ "drop_words": {
+  "0": [
+   [
+    5,
+    8
+   ],
+   [
+    5,
+    10
+   ],
+   [
+    5,
+    11
+   ]
+  ],
+  "1": [
+   [
+    5,
+    8
+   ],
+   [
+    5,
+    10
+   ],
+   [
+    5,
+    11
+   ]
+  ]
+ },
+ "_drop_words_why": "Nov 19: last line, both copies: alignment lost 'infuſi' and 'Podoliam,' and slid 'in', 'præfe{ct}um', 'i{ſt}ius' onto them (ct = 'li', ſt = a whole word). Dropped; the font has no ct/ſt ligature as a result."
+}

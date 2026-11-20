@@ -1,0 +1,25 @@
+{
+ "name": "joly2_roman",
+ "family": "Van Dijck Joly",
+ "style": "Roman",
+ "trans": "transcriptions/joly2_roman.txt",
+ "boxes": {
+  "0": [
+   130,
+   1995,
+   2030,
+   2322
+  ],
+  "1": [
+   177,
+   2130,
+   2080,
+   2459
+  ]
+ },
+ "ntext": 6,
+ "no_alpha_merge": true,
+ "rounds": 3,
+ "synth": "ſi:ſ+i,ſſ:ſ+ſ,ſt:ſ+t",
+ "_note": "Pilot Nov 18 2026. Joly Romein No. 2, 'Chr. van Dyk sculpsit', Enschede Proef 1768. Copy 0 = St Bride (IA 20248_202208 file 0102, 600 ppi); copy 1 = Wellcome (IA b30530398 file 0107, 300 ppi upsampled x2). Copy 1 rescaled x1.1622 from the original scan so its line pitch matches copy 0 (55.0 px); the Wellcome file is not at the scale its metadata implies."
+}

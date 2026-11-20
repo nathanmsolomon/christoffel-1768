@@ -1,0 +1,282 @@
+{
+ "joly2_italic_p0": {
+  "src": "work/pages/sb_0102.png",
+  "box": [
+   124,
+   3225,
+   2026,
+   3525
+  ],
+  "ppi": 600,
+  "rotate": "auto",
+  "slant": 15.5,
+  "blank": [],
+  "out": "work/joly2_italic_p0.png"
+ },
+ "joly2_italic_p1": {
+  "src": "work/pages_wel/wel_0107.png",
+  "box": [
+   135,
+   2865,
+   1832,
+   3153
+  ],
+  "ppi": 516.26,
+  "rotate": "auto",
+  "slant": 15.5,
+  "blank": [],
+  "out": "work/joly2_italic_p1.png"
+ },
+ "parel3_roman_p0": {
+  "src": "work/pages/sb_0104.png",
+  "box": [
+   118,
+   3700,
+   2028,
+   4092
+  ],
+  "ppi": 600,
+  "rotate": "auto",
+  "slant": 0,
+  "blank": [],
+  "out": "work/parel3_roman_p0.png"
+ },
+ "parel3_roman_p1": {
+  "src": "work/pages_wel/wel_0109.png",
+  "box": [
+   168,
+   3251,
+   1871,
+   3619
+  ],
+  "ppi": 516.26,
+  "rotate": "auto",
+  "slant": 0,
+  "blank": [],
+  "out": "work/parel3_roman_p1.png"
+ },
+ "parel3_italic_p0": {
+  "src": "work/pages/sb_0106.png",
+  "box": [
+   133,
+   1904,
+   2038,
+   2252
+  ],
+  "ppi": 600,
+  "rotate": "auto",
+  "slant": 14.75,
+  "blank": [
+   [
+    1150,
+    2236,
+    2045,
+    2260
+   ]
+  ],
+  "out": "work/parel3_italic_p0.png"
+ },
+ "parel3_italic_p1": {
+  "src": "work/pages_wel/wel_0111.png",
+  "box": [
+   163,
+   1733,
+   1862,
+   2062
+  ],
+  "ppi": 516.26,
+  "rotate": "auto",
+  "slant": 14.75,
+  "blank": [
+   [
+    1068,
+    2034,
+    1838,
+    2054
+   ]
+  ],
+  "out": "work/parel3_italic_p1.png"
+ },
+ "robyn2_roman_p0": {
+  "src": "work/pages/sb_0106.png",
+  "box": [
+   143,
+   3147,
+   2045,
+   3409
+  ],
+  "ppi": 600,
+  "rotate": "auto",
+  "slant": 0,
+  "blank": [],
+  "out": "work/robyn2_roman_p0.png"
+ },
+ "robyn2_roman_p1": {
+  "src": "work/pages_wel/wel_0111.png",
+  "box": [
+   164,
+   2794,
+   1861,
+   3050
+  ],
+  "ppi": 516.26,
+  "rotate": "auto",
+  "slant": 0,
+  "blank": [],
+  "out": "work/robyn2_roman_p1.png"
+ },
+ "robyn_italic_p0": {
+  "src": "work/pages/sb_0106.png",
+  "box": [
+   105,
+   3640,
+   2056,
+   3888
+  ],
+  "ppi": 600,
+  "rotate": "auto",
+  "slant": 15.0,
+  "blank": [],
+  "out": "work/robyn_italic_p0.png"
+ },
+ "robyn_italic_p1": {
+  "src": "work/pages_wel/wel_0111.png",
+  "box": [
+   129,
+   3219,
+   1868,
+   3462
+  ],
+  "ppi": 516.26,
+  "rotate": "auto",
+  "slant": 15.0,
+  "blank": [],
+  "out": "work/robyn_italic_p1.png"
+ },
+ "augustyn2_duits_p0": {
+  "src": "work/pages/sb_0116.png",
+  "box": [
+   123,
+   3241,
+   2025,
+   3995
+  ],
+  "ppi": 600,
+  "rotate": "auto",
+  "slant": 0,
+  "blank": [
+   [
+    1395,
+    3570,
+    1595,
+    3740
+   ]
+  ],
+  "out": "work/augustyn2_duits_p0.png"
+ },
+ "augustyn2_duits_p1": {
+  "src": "work/pages_wel/wel_0121.png",
+  "box": [
+   117,
+   2853,
+   1814,
+   3532
+  ],
+  "ppi": 516.26,
+  "rotate": "auto",
+  "slant": 0,
+  "blank": [
+   [
+    1241,
+    3151,
+    1414,
+    3297
+   ]
+  ],
+  "out": "work/augustyn2_duits_p1.png"
+ },
+ "mediaan2_duits_p0": {
+  "src": "work/pages/sb_0118.png",
+  "box": [
+   105,
+   3170,
+   2033,
+   3850
+  ],
+  "ppi": 600,
+  "rotate": "auto",
+  "slant": 0,
+  "blank": [
+   [
+    1848,
+    3740,
+    1925,
+    3860
+   ]
+  ],
+  "out": "work/mediaan2_duits_p0.png"
+ },
+ "mediaan2_duits_p1": {
+  "src": "work/pages_wel/wel_0123.png",
+  "box": [
+   147,
+   2808,
+   1866,
+   3423
+  ],
+  "ppi": 516.26,
+  "rotate": "auto",
+  "slant": 0,
+  "blank": [
+   [
+    1677,
+    3313,
+    1743,
+    3417
+   ]
+  ],
+  "out": "work/mediaan2_duits_p1.png"
+ },
+ "descendiaan2_duits_p0": {
+  "src": "work/pages/sb_0120.png",
+  "box": [
+   105,
+   2310,
+   2007,
+   2893
+  ],
+  "ppi": 600,
+  "rotate": "auto",
+  "slant": 0,
+  "blank": [
+   [
+    452,
+    2795,
+    545,
+    2895
+   ]
+  ],
+  "out": "work/descendiaan2_duits_p0.png"
+ },
+ "descendiaan2_duits_p1": {
+  "src": "work/pages_wel/wel_0125.png",
+  "box": [
+   160,
+   2083,
+   1857,
+   2614
+  ],
+  "ppi": 516.26,
+  "rotate": "auto",
+  "slant": 0,
+  "blank": [
+   [
+    489,
+    2515,
+    569,
+    2601
+   ]
+  ],
+  "out": "work/descendiaan2_duits_p1.png"
+ }
+}

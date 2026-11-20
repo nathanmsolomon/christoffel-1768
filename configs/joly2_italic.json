@@ -1,0 +1,64 @@
+{
+ "name": "joly2_italic",
+ "family": "Van Dijck Joly",
+ "style": "Italic",
+ "trans": "transcriptions/joly2_italic.txt",
+ "images": {
+  "0": "work/joly2_italic_p0.png",
+  "1": "work/joly2_italic_p1.png"
+ },
+ "boxes": {
+  "0": [
+   0,
+   0,
+   1987,
+   300
+  ],
+  "1": [
+   0,
+   0,
+   2066,
+   335
+  ]
+ },
+ "ntext": 4,
+ "rounds": 3,
+ "synth": "ſt:ſ+t,ſſ:ſ+ſ",
+ "slant": 15.5,
+ "_note": "Nov 18 2026, harvest of the 1768 Enschede founts captioned 'Chr. van Dyk sculpsit'. Copy 0 = St Bride (IA 20248_202208), copy 1 = Wellcome (IA b30530398) scaled x1.1622; blocks cut by scripts/make_blocks.py (configs/blocks.json). {LIG:w} = doubtful word/sort: placed by alignment, dropped by the build.",
+ "prefer_seg": true,
+ "_prefer_seg_why": "Nov 19: the lowercase alphabet is set tight; alignment split g in two in the St Bride copy (h = g's tail, i = h, j = i, k lost). Gap-cut letters from segmentation are right.",
+ "relabel": {
+  "line": 4,
+  "map": "b>a,c>b,d>c,e>d,f>e,g>f",
+  "drop": "a"
+ },
+ "_relabel_why": "Nov 19: 'Z.' cut as one piece, so on the lowercase alphabet (gap-cut, both copies) the second dot took the label a and a..f each took the next letter's label.",
+ "drop_words": {
+  "0": [
+   [
+    3,
+    5
+   ]
+  ],
+  "1": [
+   [
+    4,
+    24
+   ],
+   [
+    4,
+    25
+   ],
+   [
+    4,
+    26
+   ],
+   [
+    4,
+    28
+   ]
+  ]
+ },
+ "_drop_words_why": "Nov 19: copy 0 'judicium' mis-cut (j junk); copy 1 alphabet h,i,j,l are g,h,i,k (one more slide than copy 0)."
+}

@@ -1,0 +1,69 @@
+{
+ "name": "descendiaan2_duits",
+ "family": "Van Dijck Descendiaan Duits",
+ "style": "Roman",
+ "trans": "transcriptions/descendiaan2_duits.txt",
+ "images": {
+  "0": "work/descendiaan2_duits_p0.png",
+  "1": "work/descendiaan2_duits_p1.png"
+ },
+ "boxes": {
+  "0": [
+   0,
+   0,
+   1902,
+   583
+  ],
+  "1": [
+   0,
+   0,
+   1972,
+   617
+  ]
+ },
+ "ntext": 6,
+ "rounds": 3,
+ "_note": "Nov 18 2026, harvest of the 1768 Enschede founts captioned 'Chr. van Dyk sculpsit'. Copy 0 = St Bride (IA 20248_202208), copy 1 = Wellcome (IA b30530398) scaled x1.1622; blocks cut by scripts/make_blocks.py (configs/blocks.json). {LIG:w} = doubtful word/sort: placed by alignment, dropped by the build.",
+ "check_refs": [
+  "work/augustyn2_duits_avgF",
+  "work/mediaan2_duits_avgF"
+ ],
+ "_check_refs_why": "Nov 19 2026: no blackletter refs anywhere; the three Duits founts share an alphabet, so each is checked against the other two. Class rules (descender/ascender heights) still assume roman proportions: read those flags loosely.",
+ "drop_words": {
+  "1": [
+   [
+    6,
+    3
+   ],
+   [
+    6,
+    4
+   ],
+   [
+    6,
+    5
+   ],
+   [
+    6,
+    6
+   ],
+   [
+    6,
+    7
+   ],
+   [
+    6,
+    8
+   ],
+   [
+    6,
+    9
+   ],
+   [
+    6,
+    10
+   ]
+  ]
+ },
+ "_drop_words_why": "Nov 19: Wellcome capital line lost A, so its C..H carry B..G and I/J were cut together; St Bride's cuts are right and kept."
+}

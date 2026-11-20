@@ -1,0 +1,33 @@
+{
+ "name": "robyn_italic",
+ "family": "Van Dijck Robyn",
+ "style": "Italic",
+ "trans": "transcriptions/robyn_italic.txt",
+ "images": {
+  "0": "work/robyn_italic_p0.png",
+  "1": "work/robyn_italic_p1.png"
+ },
+ "boxes": {
+  "0": [
+   0,
+   0,
+   2019,
+   248
+  ],
+  "1": [
+   95,
+   0,
+   2098,
+   282
+  ]
+ },
+ "ntext": 6,
+ "rounds": 3,
+ "no_alpha_merge": true,
+ "synth": "ſſ:ſ+ſ,ſt:ſ+t,ct:c+t",
+ "slant": 15.0,
+ "_note": "Nov 18 2026, harvest of the 1768 Enschede founts captioned 'Chr. van Dyk sculpsit'. Copy 0 = St Bride (IA 20248_202208), copy 1 = Wellcome (IA b30530398) scaled x1.1622; blocks cut by scripts/make_blocks.py (configs/blocks.json). {LIG:w} = doubtful word/sort: placed by alignment, dropped by the build.",
+ "_boxes_why": "Nov 19: Wellcome block includes the left-margin fleurons (x<85); the aligner took each for a line's first word. x0 95.",
+ "width_cuts": true,
+ "_width_cuts_why": "Nov 19: pied setting (roman sorts in italic words, wide gaps inside words, specks): the widest-gap word breaks slid whole lines. Breaks now fitted to word widths (_typelib/word_cuts.py); checked by eye on all six lines of both copies."
+}

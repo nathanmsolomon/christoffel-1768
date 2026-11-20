@@ -1,0 +1,40 @@
+{
+ "name": "vandijck",
+ "description": "Reconstructed from Christoffel van Dijck founts in Enschede's Proef van Letteren (1768), St Bride and Wellcome copies. Each glyph is the registered average of every impression; spacing solved from printed neighbours.",
+ "win_meta": true,
+ "ascii_names": false,
+ "min_area": 12,
+ "drop_extra_lines": false,
+ "min_book": 5,
+ "below": 0.36,
+ "medoid_ref": false,
+ "per_letter_rng": false,
+ "avg_jobs": 1,
+ "align_jobs": 1,
+ "split_half": true,
+ "sb_mode": "scale",
+ "median_capital": false,
+ "unseen_median": false,
+ "fix_degenerate": null,
+ "check_build": true,
+ "check_glyphs": true,
+ "check_refs": {},
+ "_why": "Settings of the shared type-revival library for this project (read by typelib_profile.py).",
+ "release": {
+  "version": "1.000",
+  "url": "https://github.com/nathanmsolomon/christoffel-1768",
+  "rfn": "Christoffel 1768",
+  "describe_clean": "Reconstructed from the founts of Christoffel van Dijck (1606-1669, Amsterdam) in Joh. Enschede's Proef van Letteren (Haarlem, 1768), captioned 'Chr. van Dyk sculpsit': St Bride Library and Wellcome Collection copies, via the Internet Archive. Each glyph is the registered average of its printed impressions; spacing is solved from printed neighbours. Letters without reliable impressions are left out. 1000 units = the measured body.",
+  "describe_impression": "Reconstructed from the founts of Christoffel van Dijck (1606-1669, Amsterdam) in Joh. Enschede's Proef van Letteren (Haarlem, 1768), captioned 'Chr. van Dyk sculpsit': St Bride Library and Wellcome Collection copies, via the Internet Archive. Each glyph is one typical real impression, with its ink spread. Letters without reliable impressions are left out. 1000 units = the measured body.",
+  "short": [
+   [
+    "Christoffel 1768 ",
+    "Christoffel "
+   ],
+   [
+    " Duits Imp",
+    " Imp"
+   ]
+  ]
+ }
+}

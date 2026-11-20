@@ -1,0 +1,30 @@
+{
+ "name": "parel3_italic",
+ "family": "Van Dijck Parel",
+ "style": "Italic",
+ "trans": "transcriptions/parel3_italic.txt",
+ "images": {
+  "0": "work/parel3_italic_p0.png",
+  "1": "work/parel3_italic_p1.png"
+ },
+ "boxes": {
+  "0": [
+   0,
+   0,
+   1998,
+   348
+  ],
+  "1": [
+   0,
+   0,
+   2077,
+   382
+  ]
+ },
+ "ntext": 7,
+ "rounds": 3,
+ "no_alpha_merge": true,
+ "synth": "ſſ:ſ+ſ,ſt:ſ+t,ct:c+t,fi:f+i,fl:f+l",
+ "slant": 14.75,
+ "_note": "Nov 18 2026, harvest of the 1768 Enschede founts captioned 'Chr. van Dyk sculpsit'. Copy 0 = St Bride (IA 20248_202208), copy 1 = Wellcome (IA b30530398) scaled x1.1622; blocks cut by scripts/make_blocks.py (configs/blocks.json). {LIG:w} = doubtful word/sort: placed by alignment, dropped by the build."
+}
