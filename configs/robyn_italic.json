@@ -29,5 +29,7 @@
  "_note": "Nov 18 2026, harvest of the 1768 Enschede founts captioned 'Chr. van Dyk sculpsit'. Copy 0 = St Bride (IA 20248_202208), copy 1 = Wellcome (IA b30530398) scaled x1.1622; blocks cut by scripts/make_blocks.py (configs/blocks.json). {LIG:w} = doubtful word/sort: placed by alignment, dropped by the build.",
  "_boxes_why": "Nov 19: Wellcome block includes the left-margin fleurons (x<85); the aligner took each for a line's first word. x0 95.",
  "width_cuts": true,
- "_width_cuts_why": "Nov 19: pied setting (roman sorts in italic words, wide gaps inside words, specks): the widest-gap word breaks slid whole lines. Breaks now fitted to word widths (_typelib/word_cuts.py); checked by eye on all six lines of both copies."
+ "_width_cuts_why": "Nov 19: pied setting (roman sorts in italic words, wide gaps inside words, specks): the widest-gap word breaks slid whole lines. Breaks now fitted to word widths (_typelib/word_cuts.py); checked by eye on all six lines of both copies.",
+ "side_groups": "italic",
+ "_side_groups_why": "Nov 24 2026: letters with alike sides share spacing (spacing.py --groups); two copies give too few pairs for single letters."
 }

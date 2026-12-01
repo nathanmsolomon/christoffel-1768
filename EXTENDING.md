@@ -20,7 +20,7 @@ glyphs.json, metrics.json) and run results (`work/<fount>_result.json`).
 
 ```sh
 python -I -X utf8 scripts/run_size.py configs/joly2_roman.json     # one fount
-python -I -X utf8 scripts/run_vd_founts.py                         # all nine in turn
+python -I -X utf8 scripts/run_vd_founts.py                         # the other five in turn
 python -I -X utf8 scripts/make_ttf.py fonts/ttf fonts/*.otf
 ```
 

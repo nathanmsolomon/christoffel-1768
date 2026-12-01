@@ -20,9 +20,6 @@ FOUNTS = [  # (heading, file stem, published family, style, config)
     ("Parel Curcyf No. 3", "Parel", "Italic", "parel3_italic"),
     ("Robyn Romein No. 2", "Robyn", "Roman", "robyn2_roman"),
     ("Robyn Curcyf", "Robyn", "Italic", "robyn_italic"),
-    ("Augustyn Duits No. 2", "AugustynDuits", "Roman", "augustyn2_duits"),
-    ("Mediaan Duits No. 2", "MediaanDuits", "Roman", "mediaan2_duits"),
-    ("Descendiaan Duits No. 2", "DescendiaanDuits", "Roman", "descendiaan2_duits"),
 ]
 PAGES = {"Joly": "St Bride n102 / Wellcome n107", "Parel": "n104, n106 / n109, n111", "Robyn": "n106 / n111",
          "AugustynDuits": "n116 / n121", "MediaanDuits": "n118 / n123", "DescendiaanDuits": "n120 / n125"}

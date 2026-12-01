@@ -71,36 +71,3 @@
 #set par(leading: 4.2pt)
 #"miſit , adminiſtratoris adjuturum ; Allenſlebiam , quid neid inerat , Tardius aliquanto moleſtiuſque eſt. ſia , , Praſectum quando preſecturis Aperte ; Virium"]]
 #v(7mm)
-#block(breakable: false)[#lab[Augustyn Duits No. 2 · body 13.4 pt · Christoffel 1768 Augustyn Duits]
-#v(1.5mm) #block[#set text(font: "Christoffel 1768 Augustyn Duits", style: "normal", size: 13.4pt, features: ("hlig",))
-#set par(leading: 3.35pt)
-#"Als hy in de Stads Pooꝛt gekomen was Om de Waerſegger te vꝛagen wat dat bedieden mocht verwondert ſynde is hĳ ge reyſt na. eeeegghhimoott v D k M A B C D E F G H I K L M N P Q R S T U V W X Y Z"]
-#v(2.5mm) #block[#set text(font: "Christoffel 1768 Augustyn Duits", style: "normal", size: 15pt, features: ("hlig",))
-#set par(leading: 4.5pt)
-#"Als hy in de Stads Pooꝛt gekomen was Om de Waerſegger te vꝛagen wat dat bedieden mocht verwondert ſynde is hĳ ge reyſt na. eeeegghhimoott v D k M A B C D E F G"]
-#v(1.5mm) #lab[Impression] #v(1mm) #block[#set text(font: "Christoffel Augustyn Duits Imp", style: "normal", size: 15pt, features: ("hlig",))
-#set par(leading: 4.5pt)
-#"Als hy in de Stads Pooꝛt gekomen was Om de Waerſegger te vꝛagen wat dat bedieden mocht verwondert ſynde is hĳ ge reyſt na. eeeegghhimoott v D k M A B C D E F G"]]
-#v(7mm)
-#block(breakable: false)[#lab[Mediaan Duits No. 2 · body 11.9 pt · Christoffel 1768 Mediaan Duits]
-#v(1.5mm) #block[#set text(font: "Christoffel 1768 Mediaan Duits", style: "normal", size: 11.9pt, features: ("hlig",))
-#set par(leading: 2.98pt)
-#"Eenen Bergh S. Geoꝛge overgaende / vond hy veele van dat Volck / dat ſich als uyt Bevel G tot het bouwen der algemeene en Onbrug Aerde geeft / en met een Vertrouwen dat ſe en alle die ſich daer heenen toevoeghen willen G H I K L M O P Q R S T U W X Y Y ge"]
-#v(2.5mm) #block[#set text(font: "Christoffel 1768 Mediaan Duits", style: "normal", size: 15pt, features: ("hlig",))
-#set par(leading: 4.5pt)
-#"Eenen Bergh S. Geoꝛge overgaende / vond hy veele van dat Volck / dat ſich als uyt Bevel G tot het bouwen der algemeene en Onbrug Aerde geeft / en met een"]
-#v(1.5mm) #lab[Impression] #v(1mm) #block[#set text(font: "Christoffel Mediaan Duits Imp", style: "normal", size: 15pt, features: ("hlig",))
-#set par(leading: 4.5pt)
-#"Eenen Bergh S. Geoꝛge overgaende / vond hy veele van dat Volck / dat ſich als uyt Bevel G tot het bouwen der algemeene en Onbrug Aerde geeft / en met een"]]
-#v(7mm)
-#block(breakable: false)[#lab[Descendiaan Duits No. 2 · body 9.8 pt · Christoffel 1768 Descendiaan Duits]
-#v(1.5mm) #block[#set text(font: "Christoffel Descendiaan Duits", style: "normal", size: 9.8pt, features: ("hlig",))
-#set par(leading: 2.45pt)
-#"Den rĳcken in deſe tegenwooꝛdige wereldt bevelet niet Hoochmoedich te zĳn / noch hare Hope te Setten op de ongheſtadigheydt des rĳckdoms / maer den levenden Godt / die ons alle dingen rĳckelĳck verleent te genieten : Dat ſy weldadigh zĳn / die rĳcke woꝛden: Leggende Haer ſelven wech een Schat deeghlmmmn noſoſovyſ A B C D E F G H J K L MS T Z"]
-#v(2.5mm) #block[#set text(font: "Christoffel Descendiaan Duits", style: "normal", size: 15pt, features: ("hlig",))
-#set par(leading: 4.5pt)
-#"Den rĳcken in deſe tegenwooꝛdige wereldt bevelet niet Hoochmoedich te zĳn / noch hare Hope te Setten op de ongheſtadigheydt des rĳckdoms / maer den levenden"]
-#v(1.5mm) #lab[Impression] #v(1mm) #block[#set text(font: "Christoffel Descendiaan Imp", style: "normal", size: 15pt, features: ("hlig",))
-#set par(leading: 4.5pt)
-#"Den rĳcken in deſe tegenwooꝛdige wereldt bevelet niet Hoochmoedich te zĳn / noch hare Hope te Setten op de ongheſtadigheydt des rĳckdoms / maer den levenden"]]
-#v(7mm)

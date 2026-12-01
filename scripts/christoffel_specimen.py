@@ -15,9 +15,6 @@ FOUNTS = [  # (heading, file stem, family suffix, typst style, config)
     ("Parel Curcyf No. 3", "Parel", "Parel", "italic", "parel3_italic"),
     ("Robyn Romein No. 2", "Robyn", "Robyn", "normal", "robyn2_roman"),
     ("Robyn Curcyf", "Robyn", "Robyn", "italic", "robyn_italic"),
-    ("Augustyn Duits No. 2", "AugustynDuits", "Augustyn Duits", "normal", "augustyn2_duits"),
-    ("Mediaan Duits No. 2", "MediaanDuits", "Mediaan Duits", "normal", "mediaan2_duits"),
-    ("Descendiaan Duits No. 2", "DescendiaanDuits", "Descendiaan Duits", "normal", "descendiaan2_duits"),
 ]
 
 

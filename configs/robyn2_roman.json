@@ -56,5 +56,7 @@
    ]
   ]
  },
- "_drop_words_why": "Nov 19: last line, both copies: alignment lost 'infuſi' and 'Podoliam,' and slid 'in', 'præfe{ct}um', 'i{ſt}ius' onto them (ct = 'li', ſt = a whole word). Dropped; the font has no ct/ſt ligature as a result."
+ "_drop_words_why": "Nov 19: last line, both copies: alignment lost 'infuſi' and 'Podoliam,' and slid 'in', 'præfe{ct}um', 'i{ſt}ius' onto them (ct = 'li', ſt = a whole word). Dropped; the font has no ct/ſt ligature as a result.",
+ "side_groups": "roman",
+ "_side_groups_why": "Nov 24 2026: letters with alike sides share spacing (spacing.py --groups); two copies give too few pairs for single letters."
 }

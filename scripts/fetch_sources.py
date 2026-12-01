@@ -10,6 +10,7 @@ The zips go to sources/raw/<id>/ (skipped when already there; --zips DIR uses DI
 The pages named in configs/blocks.json are extracted as greyscale PNG with their original pixels
 (work/pages/sb_<n>.png, work/pages_wel/wel_<n>.png), and each block is cut by prep_block.py
 (deskew, shear of the italics, blanked uncertain sorts) to work/<fount>_p0.png / _p1.png.
+Joly Romein, the pilot, reads whole pages instead: work/page0.png and work/page1.png.
 """
 import io, json, os, subprocess, sys, time, urllib.request, zipfile
 from PIL import Image
@@ -61,6 +62,14 @@ def main():
         for n in need:
             Image.open(io.BytesIO(z.read(member.format(n=n)))).convert("L").save(f"{pre}{n}.png")
             print("page", f"{pre}{n}.png")
+    # Joly Romein (the pilot, configs/joly2_roman.json) reads whole pages: St Bride n102 as it is,
+    # and Wellcome n107 scaled x1.1622 (cubic) to St Bride's frame
+    if not os.path.exists("work/page0.png"):
+        Image.open("work/pages/sb_0102.png").save("work/page0.png")
+    if not os.path.exists("work/page1.png"):
+        import cv2
+        w = cv2.imread("work/pages_wel/wel_0107.png", 0)
+        cv2.imwrite("work/page1.png", cv2.resize(w, None, fx=1.1622, fy=1.1622, interpolation=cv2.INTER_CUBIC))
     for k, v in spec.items():
         if not os.path.exists(v["out"]):
             subprocess.run([sys.executable, "-I", "-X", "utf8", "scripts/prep_block.py", "configs/blocks.json", k],

@@ -60,5 +60,7 @@
    ]
   ]
  },
- "_drop_words_why": "Nov 19: copy 0 'judicium' mis-cut (j junk); copy 1 alphabet h,i,j,l are g,h,i,k (one more slide than copy 0)."
+ "_drop_words_why": "Nov 19: copy 0 'judicium' mis-cut (j junk); copy 1 alphabet h,i,j,l are g,h,i,k (one more slide than copy 0).",
+ "side_groups": "italic",
+ "_side_groups_why": "Nov 24 2026: letters with alike sides share spacing (spacing.py --groups); two copies give too few pairs for single letters."
 }

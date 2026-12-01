@@ -2,8 +2,7 @@
 summary: work/RUN_VD_FOUNTS.md. Restartable: a fount whose work/<name>_result.json is newer
 than its config is skipped."""
 import subprocess, sys, os, json, time
-NAMES = ["joly2_italic", "parel3_roman", "parel3_italic", "robyn2_roman", "robyn_italic",
-         "augustyn2_duits", "mediaan2_duits", "descendiaan2_duits"]
+NAMES = ["joly2_italic", "parel3_roman", "parel3_italic", "robyn2_roman", "robyn_italic"]  # blackletter (Duits) founts removed Nov 25 2026 at the user's request
 os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 log = open("work/run_vd_founts.log", "a", encoding="utf-8")
 def say(s):

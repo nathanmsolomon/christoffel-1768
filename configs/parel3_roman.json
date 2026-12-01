@@ -24,5 +24,7 @@
  "ntext": 6,
  "rounds": 3,
  "synth": "ſſ:ſ+ſ,ſt:ſ+t,ſi:ſ+i,fi:f+i,ct:c+t",
- "_note": "Nov 18 2026, harvest of the 1768 Enschede founts captioned 'Chr. van Dyk sculpsit'. Copy 0 = St Bride (IA 20248_202208), copy 1 = Wellcome (IA b30530398) scaled x1.1622; blocks cut by scripts/make_blocks.py (configs/blocks.json). {LIG:w} = doubtful word/sort: placed by alignment, dropped by the build."
+ "_note": "Nov 18 2026, harvest of the 1768 Enschede founts captioned 'Chr. van Dyk sculpsit'. Copy 0 = St Bride (IA 20248_202208), copy 1 = Wellcome (IA b30530398) scaled x1.1622; blocks cut by scripts/make_blocks.py (configs/blocks.json). {LIG:w} = doubtful word/sort: placed by alignment, dropped by the build.",
+ "side_groups": "roman",
+ "_side_groups_why": "Nov 24 2026: letters with alike sides share spacing (spacing.py --groups); two copies give too few pairs for single letters."
 }

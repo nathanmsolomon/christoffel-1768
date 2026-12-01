@@ -2,7 +2,7 @@
 
 ## 1. Aim
 
-Fonts rebuilt from nine founts cut by Christoffel van Dijck (1606–1669, Amsterdam), as
+Fonts rebuilt from six founts cut by Christoffel van Dijck (1606–1669, Amsterdam), as
 they were printed in Johannes Enschedé's type specimen *Proef van Letteren, welke gegooten
 worden in de Nieuwe Haarlemsche Lettergieterij van J. Enschedé* (Haarlem, 1768). Van Dijck's
 foundry passed after his death through the Elzeviers and Athias, and some of his matrices
@@ -41,11 +41,11 @@ number + 5.
 | Parel Curcyf No. 3 | Christoffel 1768 Parel, Italic | n106 / n111 | 5.6 pt |
 | Robyn Romein No. 2 | Christoffel 1768 Robyn, Regular | n106 / n111 | 4.6 pt |
 | Robyn Curcyf | Christoffel 1768 Robyn, Italic | n106 / n111 | 4.6 pt |
-| Augustyn Duits No. 2 | Christoffel 1768 Augustyn Duits | n116 / n121 | 13.4 pt |
-| Mediaan Duits No. 2 | Christoffel 1768 Mediaan Duits | n118 / n123 | 11.9 pt |
-| Descendiaan Duits No. 2 | Christoffel 1768 Descendiaan Duits | n120 / n125 | 9.8 pt |
 
-The Descendiaan Psalm-Nooten (music type, n130) has no letters and is not used. The body
+The specimen also shows three blackletter founts marked as Van Dijck's (Augustyn, Mediaan and
+Descendiaan Duits No. 2, pages n116–n120). They were in release 1.0 and are no longer part of
+the project from 1.1; their configs and transcriptions are not included. The Descendiaan
+Psalm-Nooten (music type, n130) has no letters and is not used. The body
 is the line pitch measured on the scans.
 
 ### 2.3 Searched and not used
@@ -90,13 +90,29 @@ of each font's averages:
 | Parel Romein | "AB" set touching | transcribed as one word |
 | Robyn Romein | box cut the last line's descenders; ct and ſt words slid on the last line | box extended; those words dropped (`drop_words`), so no ct or ſt ligature |
 | Robyn Curcyf | a pied block: roman sorts in italic words, wide gaps inside words, specks, margin marks in the Wellcome copy | re-transcribed with roman and broken words as doubtful; box moved past the margin marks; word breaks fitted to expected word widths (`width_cuts`, `scripts/word_cuts.py`) instead of the widest gaps |
-| Augustyn, Mediaan Duits | alignment slid one line by a word in one copy | `prefer_seg`; Mediaan `drop_words` for those words (the other copy supplies them) |
-| Descendiaan Duits | "noſoſovyſ" misread; M and S touch; the Wellcome alphabet line lost A | corrected transcription; "MS" as one word; Wellcome capitals dropped, St Bride supplies them |
 
 Config options: `prefer_seg` uses clean gap-cut words from segmentation where available;
 `relabel` re-maps one line's labels; `drop_words` removes words found mis-cut in one copy;
-`check_refs` names the reference averages for the glyph checker (each Duits fount is checked
-against the other two, as no other blackletter averages exist).
+`check_refs` names the reference averages for the glyph checker.
+
+**Spacing (Nov 2026).** Two changes to how the sidebearings are solved:
+- A letter built symmetrically, like n or o, now gets equal left and right sidebearings. The old
+  solver's rows gave it a right side twice its left, which put symmetric letters off centre and
+  showed most next to capitals.
+- Letters whose sides have the same shape share one sidebearing (`side_groups` in each config).
+  The groups are n-like and o-like left sides, and stem-like and bowl-like right sides. They are
+  set per style: roman and italic. Before this, a side measured from only a few
+  printed pairs could drift on its own.
+
+Sorts measured from two pairs or fewer whose solved width was impossible (narrower than
+0.6× their own ink) get their sides by `scripts/fix_widths.py`. It takes them in order from
+the base letter, the ligature's own letters, a sister Christoffel fount of the same style, or,
+last, Caslon Pica. Each one is marked in metrics.json. The fonts changed are Joly Curcyf (f, k,
+s, w, y, z), Parel Romein (w and the Et-form &) and Robyn Curcyf (à).
+
+A lighter tracing (a fixed 0.44 level with a heavier blur) was also tried and rejected. It
+lowered the fidelity by 0.02–0.045 and left Parel Romein below the print. The outlines are
+the area-matched trace, as in Caslon 1734 and Colines.
 
 Two further experiments were tried on Robyn and rejected: harvesting the roman sorts of the
 Robyn Curcyf block into Robyn Romein (they came out italic or mixed; 7 → 19 flagged glyphs),
@@ -110,8 +126,7 @@ and taking capitals from the same block into Robyn Curcyf (B, H and I came out u
 - **Glyph checks** (`check_glyphs.py`): shape and proportion tests against reference
   averages. Flags remaining at release: Joly Romein 1 (J), Joly Curcyf 9, Parel Romein 2 (j v),
   Parel Curcyf 7 (mostly false alarms; the swash Q is genuine), Robyn Romein 7, Robyn
-  Curcyf 12, Augustyn Duits 11, Mediaan Duits 7, Descendiaan Duits 10. For the Duits founts,
-  descender and ascender flags assume roman proportions and are read loosely.
+  Curcyf 12.
 - **Eye review**: a contact sheet of every font's averages, and per-impression sheets for
   flagged letters.
 
@@ -128,9 +143,6 @@ has g). No font has figures.
 | Parel Italic | ACDEFILMNPQTV | abcdefghijlmnopqrstuvyſ | & , - . : | ct fi fl ſt ſſ |
 | Robyn Regular | BCEIJMNPRTV | abcdefghijlmnopqrstuvxyæſ | & , - . ; | ſſ |
 | Robyn Italic | AMPTVZ | abcdeijlmnopqrstuàſ | , . ; | ct ſt |
-| Augustyn Duits | ABCDEFGHIKLMNOPQRSTUVWXYZ | abcdeghiklmnorstvwyĳſꝛ | - . | |
-| Mediaan Duits | ABEGHIKLMOPQRSTUVWXY | abcdefghiklmnorstuvwyſꝛ | . / | |
-| Descendiaan Duits | ABCDEFGHJKLMSTZ | abcdeghiklmnoprstvwyzĳſꝛ | - / : | |
 
 ### Known weak glyphs
 
@@ -140,8 +152,6 @@ has g). No font has figures.
 - Joly Curcyf: j in the Wellcome copy is partly the i before it; k has one impression; W and U
   are soft.
 - Robyn Romein: I carries a sliver of m; ſſ a speck.
-- Mediaan Duits: S is double-imaged (soft, not wrong). Augustyn Duits: k is soft.
-- Descendiaan Duits: r carries a neighbour, s a speck, and ĳ is rough.
 - The Impression versions use one real impression per glyph, and some of those are damaged:
   Robyn Romein Impression's M is a broken sort (about half an M), and Joly Romein Impression's
   P is a partial impression.

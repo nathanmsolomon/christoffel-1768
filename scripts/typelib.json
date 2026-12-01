@@ -21,7 +21,7 @@
  "check_refs": {},
  "_why": "Settings of the shared type-revival library for this project (read by typelib_profile.py).",
  "release": {
-  "version": "1.000",
+  "version": "1.100",
   "url": "https://github.com/nathanmsolomon/christoffel-1768",
   "rfn": "Christoffel 1768",
   "describe_clean": "Reconstructed from the founts of Christoffel van Dijck (1606-1669, Amsterdam) in Joh. Enschede's Proef van Letteren (Haarlem, 1768), captioned 'Chr. van Dyk sculpsit': St Bride Library and Wellcome Collection copies, via the Internet Archive. Each glyph is the registered average of its printed impressions; spacing is solved from printed neighbours. Letters without reliable impressions are left out. 1000 units = the measured body.",
@@ -36,5 +36,7 @@
     " Imp"
    ]
   ]
- }
+ },
+ "spacing_gauge": "equal",
+ "_why_nov22": "Nov 22-24 2026 (user: letters messy, spacing random): clean glyphs traced at 0.44 of the mean (was the area match, ~0.37, which spread ~20 px letters about 1 px into their sidebearings), blur 4 grid px and smoother potrace; fidelity on Joly 0.810 -> 0.779 (still above impression vs impression 0.773). spacing_gauge equal: symmetric letters lsb = rsb (old rows gave rsb = 2 lsb). Configs carry side_groups (spacing.py --groups). | Nov 25 2026 (user's decision after review, work/review/nov24_check): trace_thr, trace_blur, trace_smooth and trace_guard REMOVED, back to the area-matched level and library defaults (the lighter level cost 0.02-0.045 fidelity, Parel roman fell below the print, and other projects use the area match); spacing_gauge equal and side_groups KEPT. Nov 24 fonts + profile in work/review/nov24_build_backup."
 }
