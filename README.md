@@ -89,6 +89,10 @@ these fonts are unrelated to either.
 
 ## Changes
 
+- **1.2** (December 2026): no more ink wedges where two strokes nearly meet. The tracing step
+  that restores faint hairlines used to fill the narrow gap between close strokes, capping a
+  stroke with a small diamond or joining two strokes. 47 letters across the six founts lose
+  such a wedge; nothing else changes.
 - **1.1** (December 2026): spacing re-solved. Symmetric letters such as n and o now get equal
   sidebearings; before, the solver gave them a right side twice the left. Letters whose sides
   have the same shape share one sidebearing, and a few sorts measured from too few printed
