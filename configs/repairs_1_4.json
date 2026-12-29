@@ -1,0 +1,553 @@
+{
+ "Joly-Roman": {
+  "U": {
+   "copy": "Wellcome (b30530398)",
+   "block": "joly2_roman",
+   "picks": [
+    {
+     "x": 806,
+     "line": 3
+    }
+   ],
+   "impressions_used": 1
+  },
+  "P": {
+   "copy": "Wellcome (b30530398)",
+   "block": "joly2_roman",
+   "picks": [
+    {
+     "x": 579,
+     "line": 4
+    }
+   ],
+   "impressions_used": 1
+  }
+ },
+ "Joly-Italic": {
+  "W": {
+   "copy": "Wellcome (b30530398)",
+   "block": "joly2_italic",
+   "picks": [
+    {
+     "x": 806,
+     "line": 5
+    }
+   ],
+   "impressions_used": 1
+  },
+  "w": {
+   "copy": "Wellcome (b30530398)",
+   "block": "joly2_italic",
+   "picks": [
+    {
+     "x": 1852,
+     "line": 5
+    }
+   ],
+   "impressions_used": 1
+  },
+  "f": {
+   "copy": "Wellcome (b30530398)",
+   "block": "joly2_italic",
+   "picks": [
+    {
+     "x": 1206,
+     "line": 5
+    },
+    {
+     "x": 1340,
+     "line": 3
+    }
+   ],
+   "impressions_used": 2
+  },
+  "y": {
+   "copy": "Wellcome (b30530398)",
+   "block": "joly2_italic",
+   "picks": [
+    {
+     "x": 1935,
+     "line": 5
+    }
+   ],
+   "impressions_used": 1
+  },
+  "k": {
+   "copy": "Wellcome (b30530398)",
+   "block": "joly2_italic",
+   "picks": [
+    {
+     "x": 1382,
+     "line": 5
+    }
+   ],
+   "impressions_used": 1
+  },
+  "h": {
+   "copy": "Wellcome (b30530398)",
+   "block": "joly2_italic",
+   "picks": [
+    {
+     "x": 1271,
+     "line": 5
+    }
+   ],
+   "impressions_used": 1
+  },
+  "g": {
+   "copy": "Wellcome (b30530398)",
+   "block": "joly2_italic",
+   "picks": [
+    {
+     "x": 1239,
+     "line": 5
+    },
+    {
+     "x": 1720,
+     "line": 1
+    }
+   ],
+   "impressions_used": 2
+  },
+  "O": {
+   "copy": "Wellcome (b30530398)",
+   "block": "joly2_italic",
+   "picks": [
+    {
+     "x": 416,
+     "line": 5
+    }
+   ],
+   "impressions_used": 1
+  },
+  "P": {
+   "copy": "Wellcome (b30530398)",
+   "block": "joly2_italic",
+   "picks": [
+    {
+     "x": 462,
+     "line": 5
+    }
+   ],
+   "impressions_used": 1
+  },
+  "A": {
+   "copy": "Wellcome (b30530398)",
+   "block": "joly2_italic",
+   "picks": [
+    {
+     "x": 1716,
+     "line": 4
+    }
+   ],
+   "impressions_used": 1
+  },
+  "V": {
+   "copy": "Wellcome (b30530398)",
+   "block": "joly2_italic",
+   "picks": [
+    {
+     "x": 704,
+     "line": 5
+    }
+   ],
+   "impressions_used": 1
+  },
+  "j": {
+   "copy": "Wellcome (b30530398)",
+   "block": "joly2_italic",
+   "picks": [
+    {
+     "x": 893,
+     "line": 4
+    }
+   ],
+   "impressions_used": 1
+  }
+ },
+ "Parel-Roman": {
+  "W": {
+   "copy": "Wellcome (b30530398)",
+   "block": "parel3_roman",
+   "picks": [
+    {
+     "x": 1327,
+     "line": 7
+    }
+   ],
+   "impressions_used": 1
+  },
+  "w": {
+   "copy": "Wellcome (b30530398)",
+   "block": "parel3_roman",
+   "picks": [
+    {
+     "x": 1575,
+     "line": 7
+    }
+   ],
+   "impressions_used": 1
+  },
+  "j": {
+   "copy": "Wellcome (b30530398)",
+   "block": "parel3_roman",
+   "picks": [
+    {
+     "x": 1424,
+     "line": 6
+    }
+   ],
+   "impressions_used": 1
+  },
+  "f": {
+   "copy": "Wellcome (b30530398)",
+   "block": "parel3_roman",
+   "picks": [
+    {
+     "x": 243,
+     "line": 6
+    }
+   ],
+   "impressions_used": 1
+  },
+  "O": {
+   "copy": "Wellcome (b30530398)",
+   "block": "parel3_roman",
+   "picks": [
+    {
+     "x": 1151,
+     "line": 7
+    }
+   ],
+   "impressions_used": 1
+  },
+  "E": {
+   "copy": "Wellcome (b30530398)",
+   "block": "parel3_roman",
+   "picks": [
+    {
+     "x": 738,
+     "line": 7
+    }
+   ],
+   "impressions_used": 1
+  }
+ },
+ "Parel-Italic": {
+  "y": {
+   "copy": "Wellcome (b30530398)",
+   "block": "parel3_italic",
+   "picks": [
+    {
+     "x": 519,
+     "line": 1
+    }
+   ],
+   "impressions_used": 1
+  },
+  "I": {
+   "copy": "Wellcome (b30530398)",
+   "block": "parel3_italic",
+   "picks": [
+    {
+     "x": 1321,
+     "line": 3
+    }
+   ],
+   "impressions_used": 1
+  },
+  "V": {
+   "copy": "Wellcome (b30530398)",
+   "block": "parel3_italic",
+   "picks": [
+    {
+     "x": 913,
+     "line": 2
+    }
+   ],
+   "impressions_used": 1
+  },
+  "f": {
+   "copy": "Wellcome (b30530398)",
+   "block": "parel3_italic",
+   "picks": [
+    {
+     "x": 243,
+     "line": 2
+    }
+   ],
+   "impressions_used": 1
+  }
+ },
+ "Robyn-Roman": {
+  "I": {
+   "copy": "Wellcome (b30530398)",
+   "block": "robyn2_roman",
+   "picks": [
+    {
+     "x": 1286,
+     "line": 2
+    }
+   ],
+   "impressions_used": 1
+  },
+  "V": {
+   "copy": "Wellcome (b30530398)",
+   "block": "robyn2_roman",
+   "picks": [
+    {
+     "x": 591,
+     "line": 5
+    }
+   ],
+   "impressions_used": 1
+  },
+  "N": {
+   "copy": "Wellcome (b30530398)",
+   "block": "robyn2_roman",
+   "picks": [
+    {
+     "x": 1338,
+     "line": 4
+    }
+   ],
+   "impressions_used": 1
+  },
+  "T": {
+   "copy": "Wellcome (b30530398)",
+   "block": "robyn2_roman",
+   "picks": [
+    {
+     "x": 946,
+     "line": 2
+    }
+   ],
+   "impressions_used": 1
+  },
+  "P": {
+   "copy": "Wellcome (b30530398)",
+   "block": "robyn2_roman",
+   "picks": [
+    {
+     "x": 151,
+     "line": 5
+    },
+    {
+     "x": 1182,
+     "line": 6
+    }
+   ],
+   "impressions_used": 2
+  },
+  "B": {
+   "copy": "Wellcome (b30530398)",
+   "block": "robyn2_roman",
+   "picks": [
+    {
+     "x": 1224,
+     "line": 4
+    }
+   ],
+   "impressions_used": 1
+  },
+  "E": {
+   "copy": "Wellcome (b30530398)",
+   "block": "robyn2_roman",
+   "picks": [
+    {
+     "x": 981,
+     "line": 5
+    }
+   ],
+   "impressions_used": 1
+  },
+  "J": {
+   "copy": "Wellcome (b30530398)",
+   "block": "robyn2_roman",
+   "picks": [
+    {
+     "x": 1008,
+     "line": 4
+    }
+   ],
+   "impressions_used": 1
+  },
+  "g": {
+   "copy": "Wellcome (b30530398)",
+   "block": "robyn2_roman",
+   "picks": [
+    {
+     "x": 193,
+     "line": 4
+    },
+    {
+     "x": 1055,
+     "line": 4
+    }
+   ],
+   "impressions_used": 2
+  },
+  "f": {
+   "copy": "Wellcome (b30530398)",
+   "block": "robyn2_roman",
+   "picks": [
+    {
+     "x": 540,
+     "line": 1
+    }
+   ],
+   "impressions_used": 1
+  },
+  "t": {
+   "copy": "Wellcome (b30530398)",
+   "block": "robyn2_roman",
+   "picks": [
+    {
+     "x": 164,
+     "line": 6
+    }
+   ],
+   "impressions_used": 1
+  },
+  "j": {
+   "copy": "Wellcome (b30530398)",
+   "block": "robyn2_roman",
+   "picks": [
+    {
+     "x": 848,
+     "line": 6
+    }
+   ],
+   "impressions_used": 1
+  }
+ },
+ "Robyn-Italic": {
+  "T": {
+   "copy": "Wellcome (b30530398)",
+   "block": "robyn_italic",
+   "picks": [
+    {
+     "x": 1781,
+     "line": 6
+    }
+   ],
+   "impressions_used": 1
+  },
+  "P": {
+   "copy": "Wellcome (b30530398)",
+   "block": "robyn_italic",
+   "picks": [
+    {
+     "x": 1054,
+     "line": 4
+    }
+   ],
+   "impressions_used": 1
+  },
+  "V": {
+   "copy": "Wellcome (b30530398)",
+   "block": "robyn_italic",
+   "picks": [
+    {
+     "x": 945,
+     "line": 5
+    }
+   ],
+   "impressions_used": 1
+  },
+  "c": {
+   "copy": "Wellcome (b30530398)",
+   "block": "robyn_italic",
+   "picks": [
+    {
+     "x": 145,
+     "line": 5
+    },
+    {
+     "x": 1270,
+     "line": 3
+    },
+    {
+     "x": 1388,
+     "line": 2
+    },
+    {
+     "x": 1814,
+     "line": 1
+    },
+    {
+     "x": 415,
+     "line": 3
+    }
+   ],
+   "impressions_used": 5
+  },
+  "p": {
+   "copy": "Wellcome (b30530398)",
+   "block": "robyn_italic",
+   "picks": [
+    {
+     "x": 279,
+     "line": 4
+    },
+    {
+     "x": 402,
+     "line": 5
+    },
+    {
+     "x": 928,
+     "line": 6
+    },
+    {
+     "x": 1814,
+     "line": 4
+    }
+   ],
+   "impressions_used": 4
+  },
+  "M": {
+   "copy": "Wellcome (b30530398)",
+   "block": "robyn_italic",
+   "picks": [
+    {
+     "x": 1315,
+     "line": 6
+    }
+   ],
+   "impressions_used": 1
+  },
+  "j": {
+   "copy": "Wellcome (b30530398)",
+   "block": "robyn_italic",
+   "picks": [
+    {
+     "x": 1631,
+     "line": 1
+    }
+   ],
+   "impressions_used": 1
+  },
+  "Z": {
+   "copy": "Wellcome (b30530398)",
+   "block": "robyn_italic",
+   "picks": [
+    {
+     "x": 1092,
+     "line": 5
+    }
+   ],
+   "impressions_used": 1
+  },
+  "c_t": {
+   "copy": "Wellcome (b30530398)",
+   "block": "robyn_italic",
+   "picks": [
+    {
+     "x": 1546,
+     "line": 3
+    }
+   ],
+   "impressions_used": 1
+  }
+ }
+}

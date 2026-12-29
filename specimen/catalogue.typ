@@ -1,21 +1,21 @@
 #set page(paper: "a4", margin: (x: 16mm, y: 15mm), footer: context align(center, text(size: 8pt, fill: luma(110), counter(page).display())))
 #set text(font: "Libertinus Serif", size: 9pt)
 #let lab(t) = text(size: 6.5pt, fill: luma(90), t)
-#align(center)[#text(size: 20pt)[Christoffel 1768] #linebreak() #text(size: 10pt)[Catalogue of the eighteen fonts: every glyph, and what each lacks]]
+#align(center)[#text(size: 20pt)[Christoffel 1768] #linebreak() #text(size: 10pt)[Catalogue of the twelve fonts: every glyph, and what each lacks]]
 #v(4mm)
-#text(size: 8.5pt)[Each cell shows a glyph at 24 pt. Under the clean fonts, the number is how many printed impressions the glyph was averaged from (1 or 2: a single eye-checked impression). Ligatures are reached by typing their letters. Nothing is set in a fallback font.]
+#text(size: 8.5pt)[Each cell shows a glyph at 24 pt. Under the clean fonts, the number is how many printed impressions the glyph was averaged from (1 or 2: eye-checked impressions; “two V”: two V’s set close, as printers of the time did for W). Ligatures are reached by typing their letters. Nothing is set in a fallback font.]
 #v(3mm)
-#block(breakable: false)[#heading(level: 2)[Joly Romein No. 2: 41 glyphs] #text(size: 8pt)[Enschedé, Proef van Letteren (Haarlem, 1768): St Bride copy and Wellcome copy, Internet Archive pages St Bride n102 \/ Wellcome n107. Body 6.6 pt.]]
+#block(breakable: false)[#heading(level: 2)[Joly Romein No. 2: 42 glyphs] #text(size: 8pt)[Enschedé, Proef van Letteren (Haarlem, 1768): St Bride copy and Wellcome copy, Internet Archive pages St Bride n102 \/ Wellcome n107. Body 6.6 pt.]]
 #grid(columns: 10, row-gutter: 2.5mm, column-gutter: 1mm,
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Joly", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "A") #linebreak() #lab[U+0041 · 4]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Joly", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "I") #linebreak() #lab[U+0049 · 8]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Joly", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "J") #linebreak() #lab[U+004A · 5]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Joly", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "M") #linebreak() #lab[U+004D · 1]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Joly", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "N") #linebreak() #lab[U+004E · 2]]],
-  box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Joly", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "P") #linebreak() #lab[U+0050 · 2]]],
+  box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Joly", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "P") #linebreak() #lab[U+0050 · 1]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Joly", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "R") #linebreak() #lab[U+0052 · 2]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Joly", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "S") #linebreak() #lab[U+0053 · 2]]],
-  box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Joly", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "U") #linebreak() #lab[U+0055 · 2]]],
+  box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Joly", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "U") #linebreak() #lab[U+0055 · 1]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Joly", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "a") #linebreak() #lab[U+0061 · 43]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Joly", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "b") #linebreak() #lab[U+0062 · 12]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Joly", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "c") #linebreak() #lab[U+0063 · 24]]],
@@ -37,6 +37,7 @@
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Joly", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "t") #linebreak() #lab[U+0074 · 52]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Joly", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "u") #linebreak() #lab[U+0075 · 63]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Joly", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "v") #linebreak() #lab[U+0076 · 6]]],
+  box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Joly", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "w") #linebreak() #lab[U+0077 · two v]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Joly", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "æ") #linebreak() #lab[U+00E6 · 3]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Joly", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "ſ") #linebreak() #lab[U+017F · 14]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Joly", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "ſi") #linebreak() #lab[ſi · 4]]],
@@ -48,9 +49,9 @@
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Joly", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", ".") #linebreak() #lab[U+002E · 8]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Joly", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", ":") #linebreak() #lab[U+003A · 2]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Joly", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", ";") #linebreak() #lab[U+003B · 8]]])
-#v(2mm) #text(size: 8.5pt)[*Not in this font:* B, C, D, E, F, G, H, K, L, O, Q, T, V, W, X, Y, Z, k, w, x, y, z, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, ?, !, (, ), '. (Most are simply absent from the short specimen blocks; figures were not shown.)]
+#v(2mm) #text(size: 8.5pt)[*Not in this font:* B, C, D, E, F, G, H, K, L, O, Q, T, V, W, X, Y, Z, k, x, y, z, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, ?, !, (, ), '. (Most are simply absent from the short specimen blocks; figures were not shown.)]
 #v(6mm)
-#block(breakable: false)[#heading(level: 2)[Joly Romein No. 2, Impression: 41 glyphs] #text(size: 8pt)[As above, but each glyph is the single most typical real impression. Body 6.6 pt.]]
+#block(breakable: false)[#heading(level: 2)[Joly Romein No. 2, Impression: 42 glyphs] #text(size: 8pt)[As above, but each glyph is the single most typical real impression. Body 6.6 pt.]]
 #grid(columns: 10, row-gutter: 2.5mm, column-gutter: 1mm,
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Joly Imp", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "A") #linebreak() #lab[U+0041]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Joly Imp", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "I") #linebreak() #lab[U+0049]]],
@@ -82,6 +83,7 @@
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Joly Imp", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "t") #linebreak() #lab[U+0074]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Joly Imp", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "u") #linebreak() #lab[U+0075]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Joly Imp", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "v") #linebreak() #lab[U+0076]]],
+  box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Joly Imp", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "w") #linebreak() #lab[U+0077]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Joly Imp", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "æ") #linebreak() #lab[U+00E6]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Joly Imp", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "ſ") #linebreak() #lab[U+017F]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Joly Imp", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "ſi") #linebreak() #lab[ſi]]],
@@ -93,11 +95,11 @@
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Joly Imp", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", ".") #linebreak() #lab[U+002E]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Joly Imp", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", ":") #linebreak() #lab[U+003A]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Joly Imp", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", ";") #linebreak() #lab[U+003B]]])
-#v(2mm) #text(size: 8.5pt)[*Not in this font:* B, C, D, E, F, G, H, K, L, O, Q, T, V, W, X, Y, Z, k, w, x, y, z, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, ?, !, (, ), '. (Most are simply absent from the short specimen blocks; figures were not shown.)]
+#v(2mm) #text(size: 8.5pt)[*Not in this font:* B, C, D, E, F, G, H, K, L, O, Q, T, V, W, X, Y, Z, k, x, y, z, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, ?, !, (, ), '. (Most are simply absent from the short specimen blocks; figures were not shown.)]
 #v(6mm)
 #block(breakable: false)[#heading(level: 2)[Joly Curcyf No. 2: 57 glyphs] #text(size: 8pt)[Enschedé, Proef van Letteren (Haarlem, 1768): St Bride copy and Wellcome copy, Internet Archive pages St Bride n102 \/ Wellcome n107. Body 6.6 pt.]]
 #grid(columns: 10, row-gutter: 2.5mm, column-gutter: 1mm,
-  box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Joly", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "A") #linebreak() #lab[U+0041 · 2]]],
+  box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Joly", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "A") #linebreak() #lab[U+0041 · 1]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Joly", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "B") #linebreak() #lab[U+0042 · 2]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Joly", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "C") #linebreak() #lab[U+0043 · 6]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Joly", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "D") #linebreak() #lab[U+0044 · 2]]],
@@ -110,13 +112,13 @@
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Joly", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "K") #linebreak() #lab[U+004B · 2]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Joly", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "L") #linebreak() #lab[U+004C · 2]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Joly", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "N") #linebreak() #lab[U+004E · 3]]],
-  box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Joly", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "O") #linebreak() #lab[U+004F · 2]]],
-  box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Joly", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "P") #linebreak() #lab[U+0050 · 4]]],
+  box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Joly", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "O") #linebreak() #lab[U+004F · 1]]],
+  box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Joly", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "P") #linebreak() #lab[U+0050 · 1]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Joly", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "R") #linebreak() #lab[U+0052 · 2]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Joly", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "S") #linebreak() #lab[U+0053 · 2]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Joly", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "T") #linebreak() #lab[U+0054 · 2]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Joly", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "U") #linebreak() #lab[U+0055 · 2]]],
-  box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Joly", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "V") #linebreak() #lab[U+0056 · 2]]],
+  box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Joly", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "V") #linebreak() #lab[U+0056 · 1]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Joly", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "W") #linebreak() #lab[U+0057 · 1]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Joly", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "X") #linebreak() #lab[U+0058 · 2]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Joly", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "Y") #linebreak() #lab[U+0059 · 2]]],
@@ -126,7 +128,7 @@
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Joly", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "c") #linebreak() #lab[U+0063 · 15]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Joly", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "d") #linebreak() #lab[U+0064 · 14]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Joly", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "e") #linebreak() #lab[U+0065 · 40]]],
-  box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Joly", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "f") #linebreak() #lab[U+0066 · 1]]],
+  box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Joly", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "f") #linebreak() #lab[U+0066 · 2]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Joly", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "g") #linebreak() #lab[U+0067 · 2]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Joly", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "h") #linebreak() #lab[U+0068 · 1]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Joly", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "i") #linebreak() #lab[U+0069 · 61]]],
@@ -143,9 +145,9 @@
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Joly", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "t") #linebreak() #lab[U+0074 · 29]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Joly", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "u") #linebreak() #lab[U+0075 · 55]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Joly", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "v") #linebreak() #lab[U+0076 · 4]]],
-  box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Joly", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "w") #linebreak() #lab[U+0077 · 2]]],
+  box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Joly", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "w") #linebreak() #lab[U+0077 · 1]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Joly", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "x") #linebreak() #lab[U+0078 · 4]]],
-  box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Joly", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "y") #linebreak() #lab[U+0079 · 2]]],
+  box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Joly", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "y") #linebreak() #lab[U+0079 · 1]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Joly", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "z") #linebreak() #lab[U+007A · 2]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Joly", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "æ") #linebreak() #lab[U+00E6 · 6]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Joly", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "ſ") #linebreak() #lab[U+017F · 6]]],
@@ -223,7 +225,7 @@
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Parel", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "B") #linebreak() #lab[U+0042 · 2]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Parel", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "C") #linebreak() #lab[U+0043 · 6]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Parel", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "D") #linebreak() #lab[U+0044 · 2]]],
-  box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Parel", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "E") #linebreak() #lab[U+0045 · 2]]],
+  box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Parel", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "E") #linebreak() #lab[U+0045 · 1]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Parel", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "G") #linebreak() #lab[U+0047 · 2]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Parel", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "H") #linebreak() #lab[U+0048 · 2]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Parel", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "I") #linebreak() #lab[U+0049 · 2]]],
@@ -231,7 +233,7 @@
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Parel", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "L") #linebreak() #lab[U+004C · 2]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Parel", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "M") #linebreak() #lab[U+004D · 2]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Parel", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "N") #linebreak() #lab[U+004E · 2]]],
-  box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Parel", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "O") #linebreak() #lab[U+004F · 2]]],
+  box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Parel", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "O") #linebreak() #lab[U+004F · 1]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Parel", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "P") #linebreak() #lab[U+0050 · 2]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Parel", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "R") #linebreak() #lab[U+0052 · 3]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Parel", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "T") #linebreak() #lab[U+0054 · 2]]],
@@ -245,11 +247,11 @@
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Parel", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "ct") #linebreak() #lab[ct · 2]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Parel", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "d") #linebreak() #lab[U+0064 · 19]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Parel", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "e") #linebreak() #lab[U+0065 · 99]]],
-  box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Parel", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "f") #linebreak() #lab[U+0066 · 4]]],
+  box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Parel", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "f") #linebreak() #lab[U+0066 · 1]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Parel", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "g") #linebreak() #lab[U+0067 · 9]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Parel", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "h") #linebreak() #lab[U+0068 · 9]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Parel", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "i") #linebreak() #lab[U+0069 · 64]]],
-  box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Parel", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "j") #linebreak() #lab[U+006A · 2]]],
+  box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Parel", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "j") #linebreak() #lab[U+006A · 1]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Parel", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "k") #linebreak() #lab[U+006B · 2]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Parel", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "l") #linebreak() #lab[U+006C · 42]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Parel", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "m") #linebreak() #lab[U+006D · 47]]],
@@ -274,7 +276,7 @@
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Parel", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", ",") #linebreak() #lab[U+002C · 19]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Parel", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "-") #linebreak() #lab[U+002D · 5]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Parel", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", ".") #linebreak() #lab[U+002E · 9]]])
-#v(2mm) #text(size: 8.5pt)[*Not in this font:* F, J, Q, S, U, V, y, z, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, ;, :, ?, !, (, ), '. (Most are simply absent from the short specimen blocks; figures were not shown.)]
+#v(2mm) #text(size: 8.5pt)[*Not in this font:* F, Q, S, U, V, y, z, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, ;, :, ?, !, (, ), '. J gives I. (Most are simply absent from the short specimen blocks; figures were not shown.)]
 #v(6mm)
 #block(breakable: false)[#heading(level: 2)[Parel Romein No. 3, Impression: 55 glyphs] #text(size: 8pt)[As above, but each glyph is the single most typical real impression. Body 5.9 pt.]]
 #grid(columns: 10, row-gutter: 2.5mm, column-gutter: 1mm,
@@ -333,9 +335,9 @@
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Parel Imp", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", ",") #linebreak() #lab[U+002C]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Parel Imp", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "-") #linebreak() #lab[U+002D]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Parel Imp", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", ".") #linebreak() #lab[U+002E]]])
-#v(2mm) #text(size: 8.5pt)[*Not in this font:* F, J, Q, S, U, V, y, z, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, ;, :, ?, !, (, ), '. (Most are simply absent from the short specimen blocks; figures were not shown.)]
+#v(2mm) #text(size: 8.5pt)[*Not in this font:* F, Q, S, U, V, y, z, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, ;, :, ?, !, (, ), '. J gives I. (Most are simply absent from the short specimen blocks; figures were not shown.)]
 #v(6mm)
-#block(breakable: false)[#heading(level: 2)[Parel Curcyf No. 3: 46 glyphs] #text(size: 8pt)[Enschedé, Proef van Letteren (Haarlem, 1768): St Bride copy and Wellcome copy, Internet Archive pages n104, n106 \/ n109, n111. Body 5.6 pt.]]
+#block(breakable: false)[#heading(level: 2)[Parel Curcyf No. 3: 48 glyphs] #text(size: 8pt)[Enschedé, Proef van Letteren (Haarlem, 1768): St Bride copy and Wellcome copy, Internet Archive pages n104, n106 \/ n109, n111. Body 5.6 pt.]]
 #grid(columns: 10, row-gutter: 2.5mm, column-gutter: 1mm,
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Parel", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "A") #linebreak() #lab[U+0041 · 2]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Parel", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "C") #linebreak() #lab[U+0043 · 3]]],
@@ -349,7 +351,8 @@
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Parel", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "P") #linebreak() #lab[U+0050 · 3]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Parel", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "Q") #linebreak() #lab[U+0051 · 3]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Parel", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "T") #linebreak() #lab[U+0054 · 4]]],
-  box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Parel", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "V") #linebreak() #lab[U+0056 · 3]]],
+  box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Parel", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "V") #linebreak() #lab[U+0056 · 1]]],
+  box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Parel", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "W") #linebreak() #lab[U+0057 · two V]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Parel", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "a") #linebreak() #lab[U+0061 · 62]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Parel", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "b") #linebreak() #lab[U+0062 · 6]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Parel", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "c") #linebreak() #lab[U+0063 · 13]]],
@@ -372,7 +375,8 @@
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Parel", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "t") #linebreak() #lab[U+0074 · 45]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Parel", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "u") #linebreak() #lab[U+0075 · 67]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Parel", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "v") #linebreak() #lab[U+0076 · 11]]],
-  box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Parel", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "y") #linebreak() #lab[U+0079 · 2]]],
+  box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Parel", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "w") #linebreak() #lab[U+0077 · two v]]],
+  box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Parel", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "y") #linebreak() #lab[U+0079 · 1]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Parel", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "ſ") #linebreak() #lab[U+017F · 20]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Parel", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "ſſ") #linebreak() #lab[ſſ · 3]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Parel", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "ﬁ") #linebreak() #lab[U+FB01 · 7]]],
@@ -383,9 +387,9 @@
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Parel", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "-") #linebreak() #lab[U+002D · 2]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Parel", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", ".") #linebreak() #lab[U+002E · 7]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Parel", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", ":") #linebreak() #lab[U+003A · 3]]])
-#v(2mm) #text(size: 8.5pt)[*Not in this font:* B, G, H, J, K, O, R, S, U, W, X, Y, Z, k, w, x, z, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, ;, ?, !, (, ), ', æ. (Most are simply absent from the short specimen blocks; figures were not shown.)]
+#v(2mm) #text(size: 8.5pt)[*Not in this font:* B, G, H, K, O, R, S, X, Y, Z, k, x, z, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, ;, ?, !, (, ), ', æ. J gives I. U gives V. (Most are simply absent from the short specimen blocks; figures were not shown.)]
 #v(6mm)
-#block(breakable: false)[#heading(level: 2)[Parel Curcyf No. 3, Impression: 46 glyphs] #text(size: 8pt)[As above, but each glyph is the single most typical real impression. Body 5.6 pt.]]
+#block(breakable: false)[#heading(level: 2)[Parel Curcyf No. 3, Impression: 48 glyphs] #text(size: 8pt)[As above, but each glyph is the single most typical real impression. Body 5.6 pt.]]
 #grid(columns: 10, row-gutter: 2.5mm, column-gutter: 1mm,
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Parel Imp", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "A") #linebreak() #lab[U+0041]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Parel Imp", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "C") #linebreak() #lab[U+0043]]],
@@ -400,6 +404,7 @@
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Parel Imp", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "Q") #linebreak() #lab[U+0051]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Parel Imp", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "T") #linebreak() #lab[U+0054]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Parel Imp", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "V") #linebreak() #lab[U+0056]]],
+  box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Parel Imp", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "W") #linebreak() #lab[U+0057]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Parel Imp", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "a") #linebreak() #lab[U+0061]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Parel Imp", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "b") #linebreak() #lab[U+0062]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Parel Imp", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "c") #linebreak() #lab[U+0063]]],
@@ -422,6 +427,7 @@
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Parel Imp", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "t") #linebreak() #lab[U+0074]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Parel Imp", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "u") #linebreak() #lab[U+0075]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Parel Imp", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "v") #linebreak() #lab[U+0076]]],
+  box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Parel Imp", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "w") #linebreak() #lab[U+0077]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Parel Imp", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "y") #linebreak() #lab[U+0079]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Parel Imp", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "ſ") #linebreak() #lab[U+017F]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Parel Imp", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "ſſ") #linebreak() #lab[ſſ]]],
@@ -433,31 +439,32 @@
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Parel Imp", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "-") #linebreak() #lab[U+002D]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Parel Imp", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", ".") #linebreak() #lab[U+002E]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Parel Imp", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", ":") #linebreak() #lab[U+003A]]])
-#v(2mm) #text(size: 8.5pt)[*Not in this font:* B, G, H, J, K, O, R, S, U, W, X, Y, Z, k, w, x, z, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, ;, ?, !, (, ), ', æ. (Most are simply absent from the short specimen blocks; figures were not shown.)]
+#v(2mm) #text(size: 8.5pt)[*Not in this font:* B, G, H, K, O, R, S, X, Y, Z, k, x, z, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, ;, ?, !, (, ), ', æ. J gives I. U gives V. (Most are simply absent from the short specimen blocks; figures were not shown.)]
 #v(6mm)
-#block(breakable: false)[#heading(level: 2)[Robyn Romein No. 2: 42 glyphs] #text(size: 8pt)[Enschedé, Proef van Letteren (Haarlem, 1768): St Bride copy and Wellcome copy, Internet Archive pages n106 \/ n111. Body 4.6 pt.]]
+#block(breakable: false)[#heading(level: 2)[Robyn Romein No. 2: 44 glyphs] #text(size: 8pt)[Enschedé, Proef van Letteren (Haarlem, 1768): St Bride copy and Wellcome copy, Internet Archive pages n106 \/ n111. Body 4.6 pt.]]
 #grid(columns: 10, row-gutter: 2.5mm, column-gutter: 1mm,
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "B") #linebreak() #lab[U+0042 · 1]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "C") #linebreak() #lab[U+0043 · 4]]],
-  box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "E") #linebreak() #lab[U+0045 · 2]]],
-  box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "I") #linebreak() #lab[U+0049 · 2]]],
-  box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "J") #linebreak() #lab[U+004A · 4]]],
+  box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "E") #linebreak() #lab[U+0045 · 1]]],
+  box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "I") #linebreak() #lab[U+0049 · 1]]],
+  box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "J") #linebreak() #lab[U+004A · 1]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "M") #linebreak() #lab[U+004D · 4]]],
-  box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "N") #linebreak() #lab[U+004E · 2]]],
+  box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "N") #linebreak() #lab[U+004E · 1]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "P") #linebreak() #lab[U+0050 · 2]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "R") #linebreak() #lab[U+0052 · 4]]],
-  box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "T") #linebreak() #lab[U+0054 · 3]]],
-  box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "V") #linebreak() #lab[U+0056 · 2]]],
+  box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "T") #linebreak() #lab[U+0054 · 1]]],
+  box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "V") #linebreak() #lab[U+0056 · 1]]],
+  box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "W") #linebreak() #lab[U+0057 · two V]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "a") #linebreak() #lab[U+0061 · 65]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "b") #linebreak() #lab[U+0062 · 9]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "c") #linebreak() #lab[U+0063 · 23]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "d") #linebreak() #lab[U+0064 · 10]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "e") #linebreak() #lab[U+0065 · 63]]],
-  box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "f") #linebreak() #lab[U+0066 · 2]]],
-  box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "g") #linebreak() #lab[U+0067 · 6]]],
+  box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "f") #linebreak() #lab[U+0066 · 1]]],
+  box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "g") #linebreak() #lab[U+0067 · 2]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "h") #linebreak() #lab[U+0068 · 8]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "i") #linebreak() #lab[U+0069 · 63]]],
-  box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "j") #linebreak() #lab[U+006A · 2]]],
+  box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "j") #linebreak() #lab[U+006A · 1]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "l") #linebreak() #lab[U+006C · 22]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "m") #linebreak() #lab[U+006D · 45]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "n") #linebreak() #lab[U+006E · 53]]],
@@ -466,9 +473,10 @@
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "q") #linebreak() #lab[U+0071 · 10]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "r") #linebreak() #lab[U+0072 · 52]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "s") #linebreak() #lab[U+0073 · 15]]],
-  box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "t") #linebreak() #lab[U+0074 · 41]]],
+  box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "t") #linebreak() #lab[U+0074 · 1]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "u") #linebreak() #lab[U+0075 · 47]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "v") #linebreak() #lab[U+0076 · 4]]],
+  box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "w") #linebreak() #lab[U+0077 · two v]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "x") #linebreak() #lab[U+0078 · 6]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "y") #linebreak() #lab[U+0079 · 2]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "æ") #linebreak() #lab[U+00E6 · 8]]],
@@ -479,9 +487,9 @@
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "-") #linebreak() #lab[U+002D · 4]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", ".") #linebreak() #lab[U+002E · 4]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", ";") #linebreak() #lab[U+003B · 2]]])
-#v(2mm) #text(size: 8.5pt)[*Not in this font:* A, D, F, G, H, K, L, O, Q, S, U, W, X, Y, Z, k, w, z, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, :, ?, !, (, ), '. (Most are simply absent from the short specimen blocks; figures were not shown.)]
+#v(2mm) #text(size: 8.5pt)[*Not in this font:* A, D, F, G, H, K, L, O, Q, S, X, Y, Z, k, z, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, :, ?, !, (, ), '. U gives V. (Most are simply absent from the short specimen blocks; figures were not shown.)]
 #v(6mm)
-#block(breakable: false)[#heading(level: 2)[Robyn Romein No. 2, Impression: 42 glyphs] #text(size: 8pt)[As above, but each glyph is the single most typical real impression. Body 4.6 pt.]]
+#block(breakable: false)[#heading(level: 2)[Robyn Romein No. 2, Impression: 44 glyphs] #text(size: 8pt)[As above, but each glyph is the single most typical real impression. Body 4.6 pt.]]
 #grid(columns: 10, row-gutter: 2.5mm, column-gutter: 1mm,
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn Imp", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "B") #linebreak() #lab[U+0042]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn Imp", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "C") #linebreak() #lab[U+0043]]],
@@ -494,6 +502,7 @@
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn Imp", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "R") #linebreak() #lab[U+0052]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn Imp", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "T") #linebreak() #lab[U+0054]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn Imp", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "V") #linebreak() #lab[U+0056]]],
+  box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn Imp", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "W") #linebreak() #lab[U+0057]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn Imp", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "a") #linebreak() #lab[U+0061]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn Imp", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "b") #linebreak() #lab[U+0062]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn Imp", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "c") #linebreak() #lab[U+0063]]],
@@ -515,6 +524,7 @@
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn Imp", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "t") #linebreak() #lab[U+0074]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn Imp", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "u") #linebreak() #lab[U+0075]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn Imp", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "v") #linebreak() #lab[U+0076]]],
+  box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn Imp", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "w") #linebreak() #lab[U+0077]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn Imp", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "x") #linebreak() #lab[U+0078]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn Imp", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "y") #linebreak() #lab[U+0079]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn Imp", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "æ") #linebreak() #lab[U+00E6]]],
@@ -525,25 +535,26 @@
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn Imp", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "-") #linebreak() #lab[U+002D]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn Imp", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", ".") #linebreak() #lab[U+002E]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn Imp", style: "normal", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", ";") #linebreak() #lab[U+003B]]])
-#v(2mm) #text(size: 8.5pt)[*Not in this font:* A, D, F, G, H, K, L, O, Q, S, U, W, X, Y, Z, k, w, z, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, :, ?, !, (, ), '. (Most are simply absent from the short specimen blocks; figures were not shown.)]
+#v(2mm) #text(size: 8.5pt)[*Not in this font:* A, D, F, G, H, K, L, O, Q, S, X, Y, Z, k, z, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, :, ?, !, (, ), '. U gives V. (Most are simply absent from the short specimen blocks; figures were not shown.)]
 #v(6mm)
-#block(breakable: false)[#heading(level: 2)[Robyn Curcyf: 30 glyphs] #text(size: 8pt)[Enschedé, Proef van Letteren (Haarlem, 1768): St Bride copy and Wellcome copy, Internet Archive pages n106 \/ n111. Body 4.6 pt.]]
+#block(breakable: false)[#heading(level: 2)[Robyn Curcyf: 31 glyphs] #text(size: 8pt)[Enschedé, Proef van Letteren (Haarlem, 1768): St Bride copy and Wellcome copy, Internet Archive pages n106 \/ n111. Body 4.6 pt.]]
 #grid(columns: 10, row-gutter: 2.5mm, column-gutter: 1mm,
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "A") #linebreak() #lab[U+0041 · 4]]],
-  box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "M") #linebreak() #lab[U+004D · 2]]],
+  box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "M") #linebreak() #lab[U+004D · 1]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "P") #linebreak() #lab[U+0050 · 1]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "T") #linebreak() #lab[U+0054 · 1]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "V") #linebreak() #lab[U+0056 · 1]]],
-  box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "Z") #linebreak() #lab[U+005A · 2]]],
+  box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "W") #linebreak() #lab[U+0057 · two V]]],
+  box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "Z") #linebreak() #lab[U+005A · 1]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "a") #linebreak() #lab[U+0061 · 34]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "à") #linebreak() #lab[U+00E0 · 3]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "b") #linebreak() #lab[U+0062 · 5]]],
-  box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "c") #linebreak() #lab[U+0063 · 1]]],
-  box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "ct") #linebreak() #lab[ct · 4]]],
+  box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "c") #linebreak() #lab[U+0063 · 5]]],
+  box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "ct") #linebreak() #lab[ct · 1]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "d") #linebreak() #lab[U+0064 · 24]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "e") #linebreak() #lab[U+0065 · 42]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "i") #linebreak() #lab[U+0069 · 37]]],
-  box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "j") #linebreak() #lab[U+006A · 2]]],
+  box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "j") #linebreak() #lab[U+006A · 1]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "l") #linebreak() #lab[U+006C · 11]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "m") #linebreak() #lab[U+006D · 22]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "n") #linebreak() #lab[U+006E · 24]]],
@@ -559,15 +570,16 @@
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", ",") #linebreak() #lab[U+002C · 15]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", ".") #linebreak() #lab[U+002E · 3]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", ";") #linebreak() #lab[U+003B · 4]]])
-#v(2mm) #text(size: 8.5pt)[*Not in this font:* B, C, D, E, F, G, H, I, J, K, L, N, O, Q, R, S, U, W, X, Y, f, g, h, k, v, w, x, y, z, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, :, ?, !, (, ), &, \-, ', æ. (Most are simply absent from the short specimen blocks; figures were not shown.)]
+#v(2mm) #text(size: 8.5pt)[*Not in this font:* B, C, D, E, F, G, H, I, J, K, L, N, O, Q, R, S, X, Y, f, g, h, k, v, w, x, y, z, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, :, ?, !, (, ), &, \-, ', æ. U gives V. (Most are simply absent from the short specimen blocks; figures were not shown.)]
 #v(6mm)
-#block(breakable: false)[#heading(level: 2)[Robyn Curcyf, Impression: 31 glyphs] #text(size: 8pt)[As above, but each glyph is the single most typical real impression. Body 4.6 pt.]]
+#block(breakable: false)[#heading(level: 2)[Robyn Curcyf, Impression: 32 glyphs] #text(size: 8pt)[As above, but each glyph is the single most typical real impression. Body 4.6 pt.]]
 #grid(columns: 10, row-gutter: 2.5mm, column-gutter: 1mm,
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn Imp", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "A") #linebreak() #lab[U+0041]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn Imp", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "M") #linebreak() #lab[U+004D]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn Imp", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "P") #linebreak() #lab[U+0050]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn Imp", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "T") #linebreak() #lab[U+0054]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn Imp", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "V") #linebreak() #lab[U+0056]]],
+  box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn Imp", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "W") #linebreak() #lab[U+0057]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn Imp", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "Z") #linebreak() #lab[U+005A]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn Imp", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "a") #linebreak() #lab[U+0061]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn Imp", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", "à") #linebreak() #lab[U+00E0]]],
@@ -594,5 +606,5 @@
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn Imp", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", ",") #linebreak() #lab[U+002C]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn Imp", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", ".") #linebreak() #lab[U+002E]]],
   box(width: 100%)[#align(center)[#text(font: "Christoffel 1768 Robyn Imp", style: "italic", size: 24pt, features: ("liga", "hlig", "ccmp"), top-edge: "ascender", bottom-edge: "descender", ";") #linebreak() #lab[U+003B]]])
-#v(2mm) #text(size: 8.5pt)[*Not in this font:* B, C, D, E, F, G, H, I, J, K, L, N, O, Q, R, S, U, W, X, Y, f, h, k, v, w, x, y, z, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, :, ?, !, (, ), &, \-, ', æ. (Most are simply absent from the short specimen blocks; figures were not shown.)]
+#v(2mm) #text(size: 8.5pt)[*Not in this font:* B, C, D, E, F, G, H, I, J, K, L, N, O, Q, R, S, X, Y, f, h, k, v, w, x, y, z, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, :, ?, !, (, ), &, \-, ', æ. U gives V. (Most are simply absent from the short specimen blocks; figures were not shown.)]
 #v(6mm)

@@ -1,4 +1,4 @@
-"""Write specimen/catalogue.typ: every glyph of the eighteen Christoffel 1768 fonts, with the number
+"""Write specimen/catalogue.typ: every glyph of the twelve Christoffel 1768 fonts, with the number
 of printed impressions each clean glyph was averaged from, and what each font lacks.
 
 Usage: python -I -X utf8 scripts/christoffel_catalogue.py
@@ -54,6 +54,9 @@ def faces():
 EXPECTED = (list("ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789")
             + list(".,;:?!()&-'") + ["ſ", "æ"])
 NEVER = set()
+STANDINS = {("J", "I"), ("U", "V")}
+# letters rebuilt for 1.4 from chosen prints of the Wellcome copy: their own impression counts
+REPAIRS = json.load(open(os.path.join(ROOT, "configs", "repairs_1_4.json"), encoding="utf-8"))
 FEATS = '("liga", "hlig", "ccmp")'
 PRES = {"ﬀ": "ff", "ﬁ": "fi", "ﬂ": "fl", "ﬃ": "ffi", "ﬅ": "ſt"}  # presentation forms
 
@@ -69,6 +72,8 @@ def inventory(path):
     items = {}
     for u, g in sorted(cmap.items()):
         if u in (0x20, 0x0303) or g == ".notdef":
+            continue
+        if (chr(u), g) in STANDINS:      # J typed as I, U as V: listed under the letter it is
             continue
         items[g] = chr(u)
     for L in t["GSUB"].table.LookupList.Lookup:
@@ -98,27 +103,35 @@ def main():
     out = ['#set page(paper: "a4", margin: (x: 16mm, y: 15mm), footer: context align(center, text(size: 8pt, fill: luma(110), counter(page).display())))',
            '#set text(font: "Libertinus Serif", size: 9pt)',
            '#let lab(t) = text(size: 6.5pt, fill: luma(90), t)',
-           '#align(center)[#text(size: 20pt)[Christoffel 1768] #linebreak() #text(size: 10pt)[Catalogue of the eighteen fonts: every glyph, and what each lacks]]',
+           '#align(center)[#text(size: 20pt)[Christoffel 1768] #linebreak() #text(size: 10pt)[Catalogue of the twelve fonts: every glyph, and what each lacks]]',
            '#v(4mm)',
-           '#text(size: 8.5pt)[Each cell shows a glyph at 24 pt. Under the clean fonts, the number is how many printed impressions the glyph was averaged from (1 or 2: a single eye-checked impression). Ligatures are reached by typing their letters. Nothing is set in a fallback font.]',
+           '#text(size: 8.5pt)[Each cell shows a glyph at 24 pt. Under the clean fonts, the number is how many printed impressions the glyph was averaged from (1 or 2: eye-checked impressions; “two V”: two V’s set close, as printers of the time did for W). Ligatures are reached by typing their letters. Nothing is set in a fallback font.]',
            '#v(3mm)']
     summary = []
     for head, fn, fam, style, avg, body, src in faces():
         items = inventory(os.path.join(ROOT, "fonts", fn))
         n = counts(avg)
+        if avg:
+            for g, r in REPAIRS.get(fn[8:-4], {}).items():
+                if g in items:
+                    n[items[g]] = r["impressions_used"]
+            for w, v in (("W", "V"), ("w", "v")):      # two V's set close: no impressions of its own
+                if w in items and w not in n:
+                    n[w] = 0
         chars = set(items.values())
-        missing = [c for c in EXPECTED if c not in chars]
+        st_ = {a for a, b in STANDINS if a not in chars and b in chars}
+        missing = [c for c in EXPECTED if c not in chars and c not in st_]
         summary.append((head, len(items), missing))
         out.append(f'#block(breakable: false)[#heading(level: 2)[{esc(head)}: {len(items)} glyphs] #text(size: 8pt)[{esc(src)} Body {body} pt.]]')
         cells = []
         for s in sorted(set(items.values()), key=sort_key):
             c = PRES.get(s, s)
-            k = f" · {n[c]}" if c in n else ""
+            k = (f" · {n[c]}" if n[c] else " · two " + ("V" if c == "W" else "v")) if c in n else ""
             name = "U+" + "+".join(f"{ord(c):04X}" for c in s) if len(s) == 1 else esc(s)
             cells.append(f'box(width: 100%)[#align(center)[#text(font: "{fam}", style: "{style}", size: 24pt, features: {FEATS}, top-edge: "ascender", bottom-edge: "descender", "{s.replace(chr(92), chr(92)*2).replace(chr(34), chr(92)+chr(34))}") #linebreak() #lab[{name}{k}]]]')
         out.append("#grid(columns: 10, row-gutter: 2.5mm, column-gutter: 1mm,\n  " + ",\n  ".join(cells) + ")")
         ms = ", ".join(("*" + esc(c) + "*" if c in NEVER else esc(c)) for c in missing)
-        out.append(f'#v(2mm) #text(size: 8.5pt)[*Not in this font:* {ms or "nothing"}. (Most are simply absent from the short specimen blocks; figures were not shown.)]')
+        out.append(f'#v(2mm) #text(size: 8.5pt)[*Not in this font:* {ms or "nothing"}. {(" ".join(a + " gives " + b + "." for a, b in sorted(STANDINS) if a in st_) + " ") if st_ else ""}(Most are simply absent from the short specimen blocks; figures were not shown.)]')
         out.append("#v(6mm)")
     open(os.path.join(ROOT, "specimen", "catalogue.typ"), "w", encoding="utf-8", newline="\n").write("\n".join(out) + "\n")
     for head, k, m in summary:

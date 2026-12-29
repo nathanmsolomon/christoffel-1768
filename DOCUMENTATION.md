@@ -137,24 +137,32 @@ has g). No font has figures.
 
 | Font | Capitals | Lowercase | Punctuation | Ligatures |
 |---|---|---|---|---|
-| Joly Regular | AIJMNPRSU | abcdefghijlmnopqrstuvæſ | & , - . : ; | ſi ſt ſſ |
+| Joly Regular | AIJMNPRSU | abcdefghijlmnopqrstuvwæſ | & , - . : ; | ſi ſt ſſ |
 | Joly Italic | ABCDEFGHIJKLNOPRSTUVWXYZ | abcdefghijklmnopqrstuvwxyzæſ | & , . | ſt ſſ |
 | Parel Regular | ABCDEGHIKLMNOPRTWXYZ | abcdefghijklmnopqrstuvwxæſ | & , - . | ct fi ſi ſt ſſ |
-| Parel Italic | ACDEFILMNPQTV | abcdefghijlmnopqrstuvyſ | & , - . : | ct fi fl ſt ſſ |
-| Robyn Regular | BCEIJMNPRTV | abcdefghijlmnopqrstuvxyæſ | & , - . ; | ſſ |
-| Robyn Italic | AMPTVZ | abcdeijlmnopqrstuàſ | , . ; | ct ſt |
+| Parel Italic | ACDEFILMNPQTVW | abcdefghijlmnopqrstuvwyſ | & , - . : | ct fi fl ſt ſſ |
+| Robyn Regular | BCEIJMNPRTVW | abcdefghijlmnopqrstuvwxyæſ | & , - . ; | ſſ |
+| Robyn Italic | AMPTVWZ | abcdeijlmnopqrstuàſ | , . ; | ct ſt |
+
+W in Parel Italic and in both Robyn fonts, and w in Joly Regular, Parel Italic and Robyn Regular, are two
+V's or v's set close. Where a font has no J it gives I, and where it has V but no U it gives V.
+
+### Letters rebuilt for 1.4
+
+45 letters were cut again from chosen prints in the Wellcome copy, which is much sharper than the St Bride one, at the
+true scale of the block and seated on their own printed line. Most rest on a single print; Robyn Curcyf c and p average
+five and four. `configs/repairs_1_4.json` gives the block, line and position of each. The fidelity of a few of them reads low because
+the measure compares them with pieces the alignment had labelled wrongly.
 
 ### Known weak glyphs
 
-- **Robyn Curcyf**: the weakest font. c (seen only inside the ct ligature), p, j, P, T and M
-  rest on one or two poor impressions; A, V and Z are fair; g failed the clean build and is in
-  the Impression version only.
-- Joly Curcyf: j in the Wellcome copy is partly the i before it; k has one impression; W and U
-  are soft.
-- Robyn Romein: I carries a sliver of m; ſſ a speck.
+- **Robyn Curcyf**: the weakest font. j rests on one worn print; g failed the clean build and is
+  in the Impression version only.
+- Parel Romein: j is thin and broken; O has a small gap at the lower left, as printed.
+- Joly Curcyf: k, w and y have one impression each; U is soft.
+- Robyn Romein: ſſ carries a speck.
 - The Impression versions use one real impression per glyph, and some of those are damaged:
-  Robyn Romein Impression's M is a broken sort (about half an M), and Joly Romein Impression's
-  P is a partial impression.
+  Robyn Romein Impression's M is a broken sort.
 
 ## 7. Names
 

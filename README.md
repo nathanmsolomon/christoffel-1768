@@ -15,12 +15,12 @@ size names the specimen uses.
 
 | Family | Style | 1768 fount | Body | Glyphs | Fidelity: font vs print (print vs print) |
 |---|---|---|---|---|---|
-| Christoffel 1768 Joly | Regular | Joly Romein No. 2 | 6.6 pt | 41 | **0.810** (0.773) |
+| Christoffel 1768 Joly | Regular | Joly Romein No. 2 | 6.6 pt | 41 | **0.811** (0.773) |
 | | Italic | Joly Curcyf No. 2 | 6.6 pt | 57 | **0.802** (0.745) |
-| Christoffel 1768 Parel | Regular | Parel Romein No. 3 | 5.9 pt | 56 | **0.794** (0.766) |
-| | Italic | Parel Curcyf No. 3 | 5.6 pt | 46 | **0.767** (0.701) |
-| Christoffel 1768 Robyn | Regular | Robyn Romein No. 2 | 4.6 pt | 42 | **0.770** (0.713) |
-| | Italic | Robyn Curcyf | 4.6 pt | 30 | **0.720** (0.654) |
+| Christoffel 1768 Parel | Regular | Parel Romein No. 3 | 5.9 pt | 56 | **0.795** (0.766) |
+| | Italic | Parel Curcyf No. 3 | 5.6 pt | 46 | **0.768** (0.701) |
+| Christoffel 1768 Robyn | Regular | Robyn Romein No. 2 | 4.6 pt | 42 | **0.769** (0.713) |
+| | Italic | Robyn Curcyf | 4.6 pt | 30 | **0.721** (0.654) |
 
 Each family comes in two versions:
 
@@ -36,16 +36,18 @@ impressions; in every font it beats the overlap of the impressions with each oth
 
 A specimen shows each fount in a short block of text, often only six or eight lines, so
 **no font here has a full alphabet, and none has figures**. Nothing is invented: a letter is
-in a font only when real impressions of it exist in the 1768 blocks. The catalogue
+in a font only when real impressions of it exist in the 1768 blocks. The only stand-ins are those
+printers of the time used, where a fount shows no such letter: two V's set close for W (v's for w),
+I for J and V for U. The catalogue
 ([specimen/Christoffel1768_catalogue.pdf](specimen/Christoffel1768_catalogue.pdf)) shows
 every glyph, the number of impressions it was averaged from, and what each font lacks.
 
 Known weak letters (see DOCUMENTATION.md):
 
 - **Robyn Curcyf** is the weakest: worn type in a block that mixes roman sorts into the
-  italic. Its lowercase is good, but c, p, j, P, T and M rest on one or two poor impressions,
-  and g is in the Impression version only.
-- Joly Curcyf has no Q; Robyn Romein has no ct or ſt ligature.
+  italic. Its j comes from one worn print, and g is in the Impression version only.
+- Parel Romein's j is thin and broken, and its O has a small gap, as printed.
+- Joly Curcyf and Joly Romein have no Q; Robyn Romein has no ct or ſt ligature.
 
 The two smallest founts (Robyn, about 4.6 pt; Parel, about 5.8 pt) are small for the
 scans (the St Bride copy is about 476 ppi), so their outlines are softer than the larger ones.
@@ -56,6 +58,7 @@ scans (the St Bride copy is about 476 ppi), so their outlines are softer than th
   match the specimen at actual size, or larger for display.
 - Long s: type ſ (U+017F). Ligatures such as ſt, ſſ, ſi, ct, fi and fl, where a fount has
   them, come from typing their letters (standard ligatures on).
+- Parel Regular has a second, Et-form &: Stylistic Set 1.
 - In Microsoft Word, Font > Advanced > Ligatures: All.
 
 ## Installing
@@ -89,6 +92,13 @@ these fonts are unrelated to either.
 
 ## Changes
 
+- **1.4** (December 2026): 45 more letters rebuilt, each from one to five chosen prints in the sharper
+  Wellcome copy (`configs/repairs_1_4.json` lists them). Among them the W and w of Joly Curcyf and Parel
+  Romein, which had filled in, and the c, P, T and V of Robyn Curcyf, which had been cut from other letters.
+  Letters set much too loose or too tight are respaced. Joly Romein, Parel Romein and Robyn Curcyf
+  now stand on the baseline (they floated 56, 17 and 47 units above it), so text set with an earlier version shifts slightly.
+  New: W and w from two V's or v's, J from I and U from V where a font lacks them; the Et-form & of Parel Regular can be typed.
+  These letters were set into the finished fonts, so a plain run of the scripts does not reproduce them.
 - **1.3** (December 2026): 65 badly formed letters rebuilt, in the regular fonts. Some averages had wrong letters, blotted or broken
   impressions among their copies; those copies are left out and the letter averaged again from the
   good ones, or taken from the only good one. No shape is invented.
