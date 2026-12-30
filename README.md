@@ -92,6 +92,9 @@ these fonts are unrelated to either.
 
 ## Changes
 
+- **1.4.1** (December 2026): no letter changes its look. The w of three Impression fonts, two v's set close, had overlapping
+  outlines, which could leave small gaps in cutting or engraving software; it is now one outline.
+  The box shown for a missing character is an open box again, not a black one.
 - **1.4** (December 2026): 45 more letters rebuilt, each from one to five chosen prints in the sharper
   Wellcome copy (`configs/repairs_1_4.json` lists them). Among them the W and w of Joly Curcyf and Parel
   Romein, which had filled in, and the c, P, T and V of Robyn Curcyf, which had been cut from other letters.
